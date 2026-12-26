@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="blue">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DJ Israel — Hybrid Engineer</title>
+<meta name="description" content="DJ Israel (Akinpelu Israel), Hybrid Engineer from Nigeria: websites, UI/UX design, videos, graphics, automation and music.">
+<link rel="canonical" href="https://djisrael.com/">
+<link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:url" content="https://djisrael.com/"><meta property="og:site_name" content="DJ Israel">
+<meta property="og:title" content="DJ Israel — Hybrid Engineer"><meta property="og:description" content="DJ Israel (Akinpelu Israel), Hybrid Engineer from Nigeria: websites, UI/UX design, videos, graphics, automation and music.">
+<meta property="og:image" content="https://djisrael.com/preview.png"><meta property="og:image:width" content="1363"><meta property="og:image:height" content="607">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "DJ Israel", "alternateName": "Akinpelu Israel", "jobTitle": "Hybrid Engineer", "url": "https://djisrael.com/", "image": "https://djisrael.com/preview.png", "sameAs": ["https://www.youtube.com/@Djisrael27", "https://www.linkedin.com/in/akinpelu-favour-a0790026a/"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070a0f;--panel:rgba(13,18,27,.78);--panel2:rgba(21,28,41,.88);--solid:#0e131c;--line:rgba(148,163,184,.16);--ink:#e8eef7;--mute:#8a97ab;--acc:#4f8cff;--acc2:#8b5cf6;--rgb:79,140,255;--rgb2:139,92,246;--head:'Space Grotesk',system-ui,sans-serif;--sans:'Inter',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace;--ph:54px;--lw:264px}
+[data-theme=cyan]{--acc:#22d3ee;--acc2:#3b82f6;--rgb:34,211,238;--rgb2:59,130,246}
+[data-theme=violet]{--acc:#a78bfa;--acc2:#ec4899;--rgb:167,139,250;--rgb2:236,72,153}
+[data-theme=rose]{--acc:#fb7185;--acc2:#f97316;--rgb:251,113,133;--rgb2:249,115,22}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{background:var(--bg);color:var(--ink);font:14.5px/1.5 var(--sans);height:100dvh}
+button,input,textarea{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer}a{color:inherit;text-decoration:none}
+::selection{background:var(--acc);color:#fff}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:8px}
+::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-thumb{background:rgba(148,163,184,.24);border-radius:8px}::-webkit-scrollbar-thumb:hover{background:rgba(148,163,184,.4)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#bg{position:fixed;inset:0;z-index:-2}
+.orb{position:fixed;z-index:-1;border-radius:50%;filter:blur(90px);opacity:.26;pointer-events:none;}
+.orb.a{width:520px;height:520px;left:-120px;top:-140px;background:var(--acc)}.orb.b{width:560px;height:560px;right:-160px;bottom:-200px;background:var(--acc2)}
+#bgimg{position:fixed;inset:0;z-index:-3;background:center/cover no-repeat;display:none}.hasbg #bgimg{display:block}#bgimg::after{content:"";position:absolute;inset:0;background:rgba(7,10,15,.35)}
+html.hasbg .R,html.hasbg.lite .R{background:rgba(9,13,20,.78)}html.hasbg:not(.lite) .R{backdrop-filter:blur(12px)}html.hasbg .L{background:rgba(7,10,15,.6)}html.hasbg:not(.lite) .L{backdrop-filter:blur(12px)}html.hasbg #bg{opacity:.3}html.hasbg .wc b,html.hasbg .wc span,html.hasbg .nr,html.hasbg .brand{text-shadow:0 1px 8px rgba(0,0,0,.7)}.hasbg .orb{display:none}
+html.lite .orb{display:none}html.lite *{backdrop-filter:none!important}html.lite .R{background:rgba(13,18,27,.94)}html.lite .card,html.lite .nr{transition:none}html.lite .view{scroll-behavior:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:9px 16px;border-radius:12px 3px 12px 3px;background:transparent;border:1px solid var(--line);color:#dbe4f2;font:500 13px var(--mono);letter-spacing:.02em;white-space:nowrap}.btn:hover:not(:disabled){border-color:var(--acc);background:rgba(var(--rgb),.1);color:#fff}
+.btn:disabled{opacity:.3;cursor:default}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.sp{flex:1}
+kbd{font:11px var(--mono);padding:2px 6px;border-radius:5px;border:1px solid var(--line);background:rgba(148,163,184,.08);color:var(--mute)}
+
+/* one box shape for every card and project page; the whole picture shows over a soft blur of itself */
+#view .card .th{height:auto;aspect-ratio:16/10}
+#view .pj{max-width:1100px}
+#view .pj .stage{width:100%;height:auto;max-height:none;aspect-ratio:16/10;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+#view .pj .stage .th2{height:100%}
+#view .shot{display:block;position:relative;width:100%;height:100%;overflow:hidden}
+#view .shot img{position:absolute;inset:0;width:100%;height:100%}
+#view .shot .bk{object-fit:cover;filter:blur(36px) saturate(1.15) brightness(.55);transform:scale(1.4)}
+#view .shot .fg{object-fit:contain;filter:drop-shadow(0 0 18px rgba(0,0,0,.55))}
+@container vw (min-width:941px){#view .pj{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+.ytp{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#e11d2e;color:#fff;font-size:20px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.ytp:hover{transform:translate(-50%,-50%) scale(1.1)}
+.card .th{position:relative}
+</style>
+</head>
+<body>
+<div id="bgimg"></div><canvas id="bg"></canvas><div class="orb a"></div><div class="orb b"></div>
+
+<style>
+.app{height:100%;display:grid;grid-template-columns:var(--lw) minmax(0,1fr)}
+.L{display:flex;flex-direction:column;min-height:0;min-width:0}
+.brand{flex:none;display:flex;align-items:center;gap:11px;padding:18px 18px 12px}
+.brand i{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;display:grid;place-items:center;font:700 14px var(--head);font-style:normal;box-shadow:0 6px 20px rgba(var(--rgb),.35)}
+.brand b{display:block;font:600 15px var(--head);line-height:1.15}.brand small{font-size:12px;color:var(--mute)}
+.nav{flex:1;min-height:0;overflow:auto;padding:4px 10px 8px}
+.nl{font:500 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding:14px 10px 6px}
+.nr{display:flex;align-items:center;gap:12px;width:100%;height:38px;padding:0 10px;border-radius:11px;text-align:left;color:#c9d4e4;font-size:14px}
+.nr:hover{background:rgba(148,163,184,.1)}.nr.on{background:rgba(var(--rgb),.18);color:#fff;box-shadow:inset 3px 0 var(--acc)}
+.nr .ic{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;flex:none}.nr .ic svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nr .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.nr .ct{font:11px var(--mono);color:var(--mute)}
+.widget{flex:none;margin:6px 12px 10px;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:11px 13px;font:12px var(--mono)}
+.widget .wh{font:500 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:5px;display:flex;justify-content:space-between;align-items:center}.widget .wh i{width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 8px var(--acc)}
+.widget{background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 22%,transparent),transparent 70%),var(--panel2)}
+.widget .clk{display:flex;align-items:center;gap:11px;margin:4px 0 7px}.widget .clk strong{display:block;font-size:19px;color:#fff;letter-spacing:.02em}.widget .clk small{color:var(--mute);font-size:10.5px}
+#dial{flex:none;width:34px;height:34px;border-radius:50%;background:conic-gradient(var(--acc) var(--p,0deg),rgba(148,163,184,.18) 0);-webkit-mask:radial-gradient(circle,transparent 54%,#000 56%);mask:radial-gradient(circle,transparent 54%,#000 56%)}
+.widget .r{display:flex;justify-content:space-between;padding:1.5px 0;color:#c9d4e4}.widget .r span:first-child{color:var(--mute)}
+.strip{display:none}
+.panel{flex:none;height:var(--ph);display:flex;align-items:center;gap:8px;padding:0 10px;background:rgba(9,13,20,.92);border-top:1px solid var(--line);position:relative;z-index:30}
+.logo{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;font:700 12px var(--mono);color:#fff;flex:none}.logo:hover{filter:brightness(1.15)}
+.task{flex:1;min-width:0;height:36px;padding:0 4px 0 11px;border-radius:9px;display:flex;align-items:center;gap:6px;font:12px var(--mono);background:rgba(var(--rgb),.14);border-bottom:2px solid var(--acc)}
+.task span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left}.task .x{width:24px;height:24px;border-radius:6px;display:grid;place-items:center;color:var(--mute);font-size:12px;flex:none}.task .x:hover{background:rgba(148,163,184,.22);color:#fff}
+.pb2{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;color:var(--mute);flex:none;border:1px solid var(--line)}.pb2:hover{color:#fff;border-color:var(--acc)}.pb2 svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tray{width:10px;height:10px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc);flex:none}
+#menu{position:fixed;left:10px;bottom:calc(var(--ph) + 8px);width:min(300px,calc(100% - 20px));max-height:calc(100dvh - var(--ph) - 60px);background:var(--solid);border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.65);z-index:90;display:none;flex-direction:column;overflow:hidden}
+#menu.on{display:flex}#menu .l{overflow:auto;padding:8px}#menu .mi{display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:9px 10px;border-radius:9px;font-size:14px}#menu .mi:hover{background:rgba(148,163,184,.1)}#menu .mi svg{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7}#menu kbd{margin-left:auto}
+#menu h6{font:500 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding:8px 10px 4px}
+#menu .dots{display:flex;gap:10px;padding:10px;border-top:1px solid var(--line)}
+/* right panel */
+.R{margin:10px 10px 10px 0;border:1px solid var(--line);border-radius:22px;background:var(--panel);backdrop-filter:blur(12px);display:flex;flex-direction:column;min-height:0;min-width:0;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.rtop{flex:none;display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);background:rgba(7,10,15,.35)}
+.nb{width:34px;height:32px;border-radius:9px;border:1px solid var(--line);color:var(--ink);font-size:15px;flex:none}.nb:hover:not(:disabled){border-color:var(--acc)}.nb:disabled{opacity:.3;cursor:default}
+.path{flex:1;min-width:0;display:flex;align-items:center;gap:2px;font:12.5px var(--mono);color:var(--mute);overflow:hidden;white-space:nowrap}.path button{padding:3px 7px;border-radius:7px;color:#c9d4e4}.path button:hover{background:rgba(148,163,184,.14);color:#fff}.path em{font-style:normal;opacity:.5}
+.flt{width:170px;height:32px;padding:0 11px;border-radius:9px;border:1px solid var(--line);background:rgba(7,10,15,.6);color:var(--ink);font:12px var(--mono);outline:0}.flt:focus{border-color:var(--acc)}
+.vt{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}.vt button{padding:6px 11px;font:12px var(--mono);color:var(--mute)}.vt button.on{background:rgba(var(--rgb),.2);color:#fff}
+.tdots{display:flex;gap:7px;padding:0 4px}.tdots button{width:16px;height:16px;border-radius:50%;border:2px solid transparent}.tdots button.on{border-color:#fff}
+.view{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;container-type:inline-size;container-name:vw}
+.pad{padding:clamp(16px,2.4vw,30px)}
+/* hero */
+.hero{position:relative;text-align:center;padding:clamp(34px,6vh,64px) clamp(16px,3vw,40px) 26px;background:radial-gradient(800px 300px at 18% -10%,rgba(var(--rgb),.4),transparent 70%),radial-gradient(700px 320px at 92% -20%,rgba(var(--rgb2),.34),transparent 70%)}
+.hero .k{font:500 11.5px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.hero h1{font:700 clamp(34px,5.4vw,66px)/1.02 var(--head);letter-spacing:-.035em;margin:12px 0 10px;background:linear-gradient(135deg,#fff 25%,rgba(var(--rgb),1) 70%,rgba(var(--rgb2),1));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:60ch;margin:0 auto;color:#aab6c8;font-size:clamp(14px,1.2vw,16.5px)}
+.sbox{position:relative;max-width:640px;margin:24px auto 0;text-align:left}
+.sbox input{width:100%;height:54px;border-radius:999px;border:1px solid rgba(148,163,184,.3);background:rgba(7,10,15,.72);padding:0 22px 0 52px;font-size:15px;color:#fff;outline:0;backdrop-filter:blur(6px)}.sbox input:focus{border-color:var(--acc);box-shadow:0 0 0 4px rgba(var(--rgb),.18)}
+.sbox svg{position:absolute;left:20px;top:17px;width:20px;height:20px;stroke:var(--mute);fill:none;stroke-width:2}
+.sres{position:absolute;left:0;right:0;top:60px;background:var(--solid);border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.65);z-index:20;overflow:hidden;display:none}.sres.on{display:block}
+.sres button{display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;text-align:left;font-size:14px}.sres button:hover,.sres button.on{background:rgba(var(--rgb),.18)}.sres small{margin-left:auto;font:11px var(--mono);color:var(--mute)}
+.sres .ic{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;flex:none}.sres .ic svg{position:static;width:15px;height:15px;stroke:currentColor;stroke-width:1.8}
+.short{display:flex;gap:6px;margin:26px auto 0;max-width:900px;justify-content:safe center;overflow-x:auto;scrollbar-width:none;padding:4px}.short::-webkit-scrollbar{display:none}
+.sh1{flex:none;width:92px;display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px 4px;border-radius:14px;font-size:12.5px;color:#c9d4e4}.sh1:hover{background:rgba(148,163,184,.1);color:#fff}
+.sh1 .lb2{min-height:2.3em;text-align:center;line-height:1.15;max-width:100%}.sh1 .ic{width:56px;height:56px;border-radius:17px;display:grid;place-items:center}.sh1 .ic svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+/* sections + cards */
+.sec{padding:8px clamp(16px,2.4vw,30px) 18px}
+.sech{display:flex;align-items:center;gap:12px;margin:14px 0 12px}.sech h2{font:700 clamp(19px,2vw,24px) var(--head);letter-spacing:-.01em}.sech .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center}.sech .ic svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.see{margin-left:auto;font-weight:600;font-size:13.5px;color:var(--acc);padding:6px 4px}.see:hover{text-decoration:underline}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--panel2);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-align:left;display:flex;flex-direction:column;transition:transform .15s,border-color .15s,box-shadow .15s;position:relative;min-width:0}
+.card:hover{transform:translateY(-3px);border-color:rgba(var(--rgb),.7);box-shadow:0 16px 36px rgba(var(--rgb),.16)}
+.card .th{aspect-ratio:16/10;position:relative;overflow:hidden;background:var(--bg)}
+.card .meta{padding:12px 14px 14px;min-width:0}.card h3{font:600 15.5px var(--head);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.card p{font-size:12.5px;color:var(--mute);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc{padding:2px 0}.pc small{font:11px var(--mono);color:var(--acc);letter-spacing:.06em;text-transform:uppercase}.pc h3{margin:6px 0 4px;white-space:normal!important}.pc p{white-space:normal!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;line-height:1.55}
+.tl{position:relative;margin-top:8px;padding-left:22px;border-left:1px solid var(--line)}.tl>div{position:relative;padding:0 0 18px}.tl>div::before{content:"";position:absolute;left:-27px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--acc)}.tl small{font:12px var(--mono);color:var(--acc)}.tl b{display:block;font:600 16px var(--head);margin:1px 0 2px}.tl p{color:#aab6c8;font-size:14px;max-width:62ch}
+.jn{max-width:820px}.jn .sech{margin:0 0 4px}.jl{font:12.5px var(--mono);color:var(--mute);margin-bottom:18px}.jn .tl{margin-top:0}.tl p{margin:6px 0 0}.tl .chips{margin:10px 0 0}.jd{margin-top:28px}.jd p{color:#c9d4e4;line-height:1.7;margin:0 0 12px;max-width:68ch}.hy{font:700 clamp(28px,3.6vw,42px) var(--head);letter-spacing:-.02em;margin:4px 0 2px;background:linear-gradient(135deg,#fff,var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}.hs{font:500 12.5px var(--mono)!important;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)!important}
+.tl .sb{display:block;font:12.5px var(--mono);font-style:normal;color:var(--mute);margin:0 0 4px}.ls{margin:4px 0 0;padding-left:18px;color:#aab6c8;font-size:14px;line-height:1.7}.ls li::marker{color:var(--acc)}
+.ill{float:right;width:200px;height:100px;margin:0 0 10px 18px;border:1px solid var(--line);border-radius:14px;background:rgba(7,10,15,.45)}.ill *{stroke:var(--acc);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}.ill .f{fill:rgba(var(--rgb),.22)}.ill .fl{fill:var(--acc);stroke:none}.ill .tx{fill:var(--acc);stroke:none;font:700 22px var(--mono)}.clr{display:block;clear:both}
+.cmp{max-width:620px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+@media(max-width:760px){.ill{float:none;display:block;width:100%;max-width:260px;margin:0 0 10px}}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:760px}.three>div{border:1px solid var(--line);border-radius:14px;padding:14px;background:rgba(7,10,15,.4)}.three b{display:block;font:700 17px var(--head)}.three em{display:block;font:11.5px var(--mono);font-style:normal;color:var(--acc);letter-spacing:.08em;text-transform:uppercase;margin:3px 0 8px}.three small{color:#aab6c8;font-size:13px;line-height:1.5}
+@media(max-width:760px){.three{grid-template-columns:1fr}}
+.qh{font:600 clamp(17px,2vw,21px)/1.3 var(--head);margin:0 0 8px;color:#fff}.qa{padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:rgba(7,10,15,.35);max-width:760px}.qa p{margin:0 0 10px}
+.bars{display:grid;gap:12px;margin:14px 0 0}.bt{display:flex;justify-content:space-between;font:13px var(--mono);color:#c9d4e4;margin-bottom:5px}.bt b{color:var(--acc);font-weight:500}.bk{height:8px;border-radius:99px;background:rgba(148,163,184,.14);overflow:hidden}.bk i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.rd{max-width:680px}.rd p{color:#c9d4e4;font-size:16px;line-height:1.75;margin:0 0 16px}
+.smp{position:absolute;top:9px;right:9px;font:10px var(--mono);background:rgba(0,0,0,.6);padding:2px 9px;border-radius:99px;color:#cbd5e1;z-index:3;letter-spacing:.04em}
+.tag{display:inline-block;font:500 10px var(--mono);padding:2px 8px;border-radius:5px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;margin-left:8px;vertical-align:middle}
+/* thumbs */
+.bro{width:100%;height:100%;display:flex;flex-direction:column;background:#0b0f16}
+.bro .bar{flex:none;display:flex;align-items:center;gap:5px;padding:7px 10px;background:rgba(21,28,41,.95);border-bottom:1px solid var(--line)}.bro .bar i{width:7px;height:7px;border-radius:50%;background:#3a4558}
+.bro .url{margin-left:6px;flex:1;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 10px;font:10px var(--mono);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bro .pg{flex:1;min-height:0;container-type:size;background:linear-gradient(135deg,hsl(var(--h,215) 75% 42%),hsl(calc(var(--h,215) + 50) 70% 20%));display:flex;flex-direction:column;padding:4cqh 5cqw;gap:5cqh}
+.bro .nv2{flex:none;display:flex;gap:2cqw;align-items:center}.bro .nv2 i{height:2.4cqh;width:9cqw;background:rgba(255,255,255,.35);border-radius:4px}.bro .nv2 i:first-child{width:14cqw;background:rgba(255,255,255,.85)}.bro .nv2 b{margin-left:auto;height:4cqh;width:12cqw;border-radius:99px;background:rgba(255,255,255,.9)}
+.bro .hr{flex:1;min-height:0;display:grid;place-items:center;font:700 min(30cqh,22cqw) var(--head);color:#fff;letter-spacing:-.03em;text-shadow:0 8px 30px rgba(0,0,0,.35)}
+.bro .cd{flex:none;display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;height:18cqh}.bro .cd i{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.18);border-radius:6px}
+.t{position:absolute;inset:0;display:grid;place-items:center;container-type:size;overflow:hidden}
+.t.video{background:linear-gradient(135deg,hsl(var(--h) 70% 38%),hsl(calc(var(--h) + 40) 65% 14%))}.t.video::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 2px,transparent 2px 4px)}
+.play{width:min(26cqh,60px);height:min(26cqh,60px);border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;z-index:2;box-shadow:0 8px 24px rgba(0,0,0,.4)}.play::before{content:"";margin-left:8%;border-left:min(9cqh,20px) solid #111;border-top:min(6cqh,13px) solid transparent;border-bottom:min(6cqh,13px) solid transparent}
+.t.image{background:linear-gradient(135deg,hsl(var(--h) 70% 30%),hsl(calc(var(--h) + 60) 70% 16%))}.t.image i{position:absolute;border-radius:50%}.t.image i:nth-child(1){width:46cqh;height:46cqh;left:12%;top:18%;background:hsl(calc(var(--h) + 20) 85% 60%/.8)}.t.image i:nth-child(2){width:34cqh;height:34cqh;right:14%;bottom:12%;background:hsl(calc(var(--h) + 90) 80% 60%/.75)}.t.image i:nth-child(3){width:60%;height:14%;left:20%;bottom:20%;border-radius:8px;background:rgba(255,255,255,.2)}
+.t.photo{background:linear-gradient(180deg,hsl(var(--h) 70% 55%),hsl(calc(var(--h) + 40) 60% 22%))}.t.photo svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:70%}
+.t.flow{background:#0a0e15}.t.flow svg{width:78%;height:78%}
+.t.book{background:linear-gradient(135deg,#111826,#0a0e15)}.bkc{height:80%;aspect-ratio:.7;border-radius:3px 8px 8px 3px;background:linear-gradient(90deg,rgba(0,0,0,.3) 0 6px,transparent 6px),linear-gradient(135deg,hsl(var(--h) 75% 55%),hsl(calc(var(--h) + 50) 70% 40%));padding:12% 10% 10% 16%;display:flex;align-items:flex-end;box-shadow:5px 8px 20px rgba(0,0,0,.5);font:700 clamp(9px,5cqh,16px)/1.1 var(--head);color:#fff}
+.t.note{background:#0b0f16;align-content:center;padding:12% 10%}.t.note i{display:block;height:2.2cqh;border-radius:3px;background:rgba(148,163,184,.25);margin:3cqh 0;width:100%}.t.note i:first-child{width:50%;height:4.4cqh;background:rgba(var(--rgb),.7)}.t.note i:nth-child(3){width:86%}.t.note i:nth-child(5){width:64%}
+.t.audio{background:linear-gradient(135deg,#0d1220,#0a0e15)}.rec{width:min(60cqh,120px);aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#05080c 0 2px,#111a28 2px 4px);display:grid;place-items:center;position:relative;box-shadow:0 8px 20px rgba(0,0,0,.5);z-index:1}.rec::after{content:"";position:absolute;width:34%;height:34%;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.wave{position:absolute;left:8%;right:8%;bottom:10%;height:20%;display:flex;gap:3px;align-items:flex-end}.wave i{flex:1;background:rgba(var(--rgb),.55);border-radius:2px}
+.t.client{background:linear-gradient(135deg,#101727,#0a0e15)}.av{width:min(50cqh,96px);aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,hsl(var(--h) 70% 50%),hsl(calc(var(--h) + 60) 70% 40%));display:grid;place-items:center}.av svg{width:55%;height:55%;stroke:#fff;fill:none;stroke-width:1.7}
+/* project / sample page */
+.back{margin-bottom:16px}.ph{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}.ph h1{font:700 clamp(22px,2.8vw,32px) var(--head);letter-spacing:-.02em}
+.pj{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,2.4vw,32px);align-items:start}.pj .info p{color:#aab6c8}.pj .stage{margin:0;height:auto;aspect-ratio:4/3;max-height:calc(100dvh - 190px)}.stage{height:clamp(240px,52vh,540px);margin-bottom:20px;border-radius:16px;overflow:hidden;border:1px solid var(--line);position:relative}.stage .th2{position:absolute;inset:0}
+.pd{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}.pd p{color:#aab6c8;max-width:60ch}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font:13px var(--mono)}.kv span:first-child{color:var(--mute)}.kv span:last-child{text-align:right;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chip{font:12px var(--mono);padding:3px 10px;border-radius:8px;background:rgba(148,163,184,.1);border:1px solid var(--line);color:#c9d4e4}
+.lb{display:block;font:500 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:16px 0 4px}
+/* about */
+.ab{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);background:var(--panel2);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.abc{padding:clamp(18px,2.4vw,30px);min-width:0}.abg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
+.phot{position:relative;min-height:340px;background:#0b0f16}.phot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%}#bav{overflow:hidden;background-size:cover;background-position:center 20%;color:transparent}#bav.ph1{color:transparent}.pph{position:absolute;inset:0;display:grid;place-items:center;font:700 clamp(60px,9vw,110px) var(--head);color:rgba(255,255,255,.9);background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.pu{position:absolute;left:12px;bottom:12px;z-index:2;cursor:pointer;font:600 12.5px var(--sans);padding:8px 13px;border-radius:10px;background:rgba(7,10,15,.78);border:1px solid var(--line);color:#fff}.pu:hover{border-color:var(--acc)}
+.frm{display:flex;align-items:center;gap:14px;margin-top:22px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(7,10,15,.5)}.frm:hover{border-color:var(--acc)}.frm div{flex:1;min-width:0}.frm b{display:block;font:600 15px var(--head)}.frm small{font:12px var(--mono);color:var(--mute)}.frm span{font-weight:600;font-size:13px;color:var(--acc)}
+.sx{width:30px;height:30px;border-radius:8px;color:var(--mute);font-size:13px;flex:none}.sx:hover{background:rgba(148,163,184,.2);color:#fff}.hero .sx{position:absolute;top:12px;right:12px}
+.ytb{display:flex;align-items:center;gap:14px;background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:12px 14px}.ytb .t1{flex:1;min-width:0}.ytb b{display:block;font:600 15px var(--head)}.ytb small{color:var(--mute);font-size:12.5px}
+.ab h2{font:700 24px var(--head);margin-bottom:8px}.ab .abp{color:#aab6c8;line-height:1.65;max-width:54ch}
+.abs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.abs div{background:rgba(7,10,15,.5);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.abs b{display:block;font:700 clamp(22px,2.4vw,30px) var(--head)}.abs span{font-size:11.5px;color:var(--mute)}
+.nf{background:rgba(5,8,12,.8);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:12.5px/1.7 var(--mono);margin-top:16px}.nf b{color:var(--acc);font-weight:500}.nf .h{color:#fff}
+.ct1{background:var(--panel2);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,2.4vw,30px)}.ct1 h2{font:700 clamp(24px,3vw,34px)/1.1 var(--head);letter-spacing:-.02em}.ct1 p{color:var(--mute);margin:6px 0 16px}
+.kr{display:flex;align-items:center;gap:12px;padding:13px 0;border-top:1px solid var(--line);font-size:14.5px;user-select:text}.kr span:first-child{color:var(--mute);font:12px var(--mono);letter-spacing:.08em;text-transform:uppercase;width:96px;flex:none}.kr span:nth-child(2){flex:1;word-break:break-all}
+table{width:100%;border-collapse:collapse;font:13px var(--mono)}th{text-align:left;font:500 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding:8px 12px;border-bottom:1px solid var(--line)}td{padding:11px 12px;border-bottom:1px solid var(--line);color:#c9d4e4}tr.rw{cursor:pointer}tr.rw:hover td{background:rgba(var(--rgb),.1)}
+.fh{display:flex;align-items:baseline;gap:14px;margin-bottom:18px;flex-wrap:wrap}.fh h1{font:700 clamp(26px,3.2vw,38px) var(--head);letter-spacing:-.02em}.fh small{font:12px var(--mono);color:var(--mute)}
+.ghost{max-width:520px;margin:6vh auto;border:2px dashed rgba(148,163,184,.25);border-radius:18px;padding:34px;text-align:center;color:var(--mute)}.ghost b{display:block;font:600 16px var(--mono);color:var(--ink);margin-bottom:6px}
+/* terminal */
+.term{height:100%;min-height:340px;background:rgba(4,6,10,.88);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font:13px/1.65 var(--mono);overflow:auto;cursor:text;user-select:text}
+.term .o{white-space:pre-wrap;color:#b9c6d9}.term .p{color:var(--acc)}.term .e{color:#fb7185}.term .h{color:#fff}.term .in{display:flex;gap:8px}.term input{flex:1;background:none;border:0;outline:0;color:#fff;font:inherit;caret-color:var(--acc)}
+/* palette */
+#pal{position:fixed;inset:0;z-index:120;background:rgba(3,5,9,.6);backdrop-filter:blur(4px);display:none;align-items:flex-start;justify-content:center;padding:12vh 14px 0}#pal.on{display:flex}
+.pbx{width:min(600px,100%);background:var(--solid);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.7);overflow:hidden}
+.pbx input{width:100%;padding:16px 18px;background:none;border:0;border-bottom:1px solid var(--line);outline:0;font:15px var(--mono);color:#fff}
+.pl{max-height:50vh;overflow:auto;padding:6px}.pl button{display:flex;align-items:center;gap:12px;width:100%;padding:9px 12px;border-radius:9px;text-align:left;font:13px var(--mono)}.pl button.on{background:rgba(var(--rgb),.2)}.pl small{margin-left:auto;color:var(--mute);font-size:11px}
+.pf{padding:8px 14px;border-top:1px solid var(--line);font:11px var(--mono);color:var(--mute);display:flex;gap:14px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--panel2);border:1px solid var(--acc);padding:10px 18px;border-radius:12px;font-size:13.5px;z-index:130;opacity:0;pointer-events:none;transition:opacity .2s;max-width:calc(100% - 24px)}#toast.on{opacity:1}
+.view.emp{overflow:hidden}.wall{position:relative;height:100%;overflow:hidden;background:#070b12}
+.wall i{position:absolute;width:90%;height:90%;border-radius:50%;will-change:transform}
+.w1{left:-20%;top:-30%;background:radial-gradient(closest-side,rgba(var(--rgb),.55),transparent);animation:wf1 22s ease-in-out infinite alternate}
+.w2{right:-25%;bottom:-35%;background:radial-gradient(closest-side,rgba(var(--rgb2),.5),transparent);animation:wf2 28s ease-in-out infinite alternate}
+.w3{left:25%;top:20%;width:60%;height:60%;background:radial-gradient(closest-side,rgba(34,211,238,.28),transparent);animation:wf3 34s ease-in-out infinite alternate}
+@keyframes wf1{to{transform:translate(35%,25%) scale(1.15)}}@keyframes wf2{to{transform:translate(-30%,-25%) scale(1.2)}}@keyframes wf3{to{transform:translate(-40%,30%) scale(.8)}}
+.wg{position:absolute;inset:0;background-image:linear-gradient(rgba(148,163,184,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.06) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(circle at 50% 50%,#000,transparent 75%);mask-image:radial-gradient(circle at 50% 50%,#000,transparent 75%)}
+.wc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center}.wc b{font:700 clamp(56px,11vw,128px)/1 var(--head);letter-spacing:-.04em;background:linear-gradient(180deg,#fff,rgba(255,255,255,.5));-webkit-background-clip:text;background-clip:text;color:transparent}.wc span{font:500 clamp(12px,1.4vw,16px) var(--mono);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+
+.wc .wr{margin-top:2px;color:var(--acc)}
+.wc{z-index:2}
+
+.hasbg .wall{background:transparent}.hasbg .wall i{display:none}
+html.lite .wall i{animation:none}
+@media(max-height:760px){.widget .wh,.widget .r{display:none}.widget{padding:7px 11px}.widget .clk{margin:0}}
+@media(max-width:1000px){.pd,.ab,.pj,.abg{grid-template-columns:1fr}.phot{min-height:0;aspect-ratio:4/3}.pj .stage{max-height:none}.row3{grid-template-columns:repeat(2,minmax(0,1fr))}.path{display:none}}
+/* phone: content on top, strip of folder blocks, bottom bar */
+@media(max-width:760px){
+ .app{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto var(--ph)}
+ .L{display:contents}.brand,.nav,.widget{display:none}
+ .R{grid-row:1;margin:0;border-radius:0;border:0;border-bottom:1px solid var(--line)}
+ .strip{grid-row:2;display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 10px 8px;background:rgba(9,13,20,.9);scrollbar-width:none}.strip::-webkit-scrollbar{display:none}
+ .blk{flex:none;width:calc((100% - 32px)/5);min-width:62px;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;gap:5px;padding:7px 2px;border-radius:13px;font-size:10.5px;color:#c9d4e4;border:1px solid transparent}
+ .blk.on{background:rgba(var(--rgb),.18);border-color:rgba(var(--rgb),.6)}.blk .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center}.blk .ic svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.blk span{max-width:100%;white-space:normal;text-align:center;line-height:1.15;min-height:2.3em;overflow-wrap:anywhere}
+ *{backdrop-filter:none!important}.R{background:rgba(13,18,27,.94)}.row3,.short,.strip{overscroll-behavior-x:contain}
+ .panel{grid-row:3}.rtop{padding:8px 10px}.flt{flex:1;width:auto}.vt,.tdots{display:none}.rtop #ct{display:none}.rtop .btn{padding:7px 10px}.phot{aspect-ratio:1/1}
+ .grid{grid-template-columns:1fr}.stage{height:230px}.pj .stage{height:auto}.sec{padding-left:14px;padding-right:14px}.hero{padding-top:28px}.sbox input{height:50px}.sbox svg{top:15px}.sres{top:56px}
+ .abs{grid-template-columns:repeat(3,1fr)}.nf{display:none}.sh1{width:78px}.sh1 .ic{width:48px;height:48px}
+}
+
+@container vw (max-width:940px){.abg,.pd,.pj{grid-template-columns:minmax(0,1fr)}.ab{grid-template-columns:minmax(0,.7fr) minmax(0,2fr)}.row3{grid-template-columns:repeat(2,minmax(0,1fr))}.pj .stage{max-height:none}}
+
+@container vw (max-width:680px){.ab{grid-template-columns:minmax(0,1fr)}.phot{min-height:0;aspect-ratio:4/3}.row3{grid-template-columns:minmax(0,1fr)}.ill{float:none;display:block;margin:0 0 10px}.three{grid-template-columns:1fr}}
+.abs{grid-template-columns:repeat(3,minmax(0,1fr))}
+@container vw (max-width:560px){.abs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.ab{padding:14px;gap:clamp(16px,2.4vw,28px);grid-template-columns:minmax(0,1.05fr) minmax(0,2fr)}
+.ab .phot{align-self:stretch;aspect-ratio:auto;min-height:420px;width:100%;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.35),inset 0 0 0 1px rgba(255,255,255,.08)}
+.ab .abc{padding:6px 10px 6px 0}
+.pph{font-size:clamp(64px,11cqw,130px);letter-spacing:2px;place-items:center;padding:0}
+@container vw (max-width:940px){.ab{grid-template-columns:minmax(0,1fr) minmax(0,1.8fr)}}
+@container vw (max-width:680px){.ab{grid-template-columns:minmax(0,1fr)}.ab .phot{aspect-ratio:4/3;min-height:0;max-height:none}.ab .abc{padding:0 6px 8px}}
+
+.ab{grid-template-columns:minmax(0,1.2fr) minmax(0,2fr)}
+.ab .phot{box-shadow:0 10px 30px rgba(0,0,0,.35),0 0 0 3px rgba(255,255,255,.92),0 0 0 4px rgba(255,255,255,.2)}
+.ab{padding:18px}
+@container vw (max-width:940px){.ab{grid-template-columns:minmax(0,1.2fr) minmax(0,1.8fr)}}
+@container vw (max-width:680px){.ab{grid-template-columns:minmax(0,1fr)}}
+
+.ab{padding:10px;gap:22px;grid-template-columns:minmax(0,1.5fr) minmax(0,2fr)}
+.ab .abc{padding:10px 14px 10px 0}
+@container vw (max-width:1000px){.abg{grid-template-columns:minmax(0,1fr)}.abs{max-width:420px}}
+@container vw (max-width:940px){.ab{grid-template-columns:minmax(0,1.2fr) minmax(0,1.8fr)}}
+@container vw (max-width:680px){.ab{grid-template-columns:minmax(0,1fr);padding:10px}.ab .abc{padding:0 8px 10px}}
+
+.abs{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+.abs div:nth-child(3){grid-column:1/-1;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.abs div:nth-child(3) b{display:inline-block}
+.abs div:nth-child(3) span{display:inline}
+@container vw (max-width:1000px){.abs{max-width:none}}
+
+@container vw (max-width:680px){.abs{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px}.abs div,.abs div:nth-child(3){grid-column:auto;display:block;padding:12px 10px;text-align:left}.abs div:nth-child(3) b{display:block}.abs div:nth-child(3) span{display:block}.abs b{font-size:24px}.abs span{font-size:11px;line-height:1.35}}
+
+.abs div,.abs div:nth-child(3){text-align:center;display:flex!important;flex-direction:column;align-items:center;justify-content:center}
+.abs div:nth-child(3){flex-direction:row;gap:10px}
+.abs b,.abs span{text-align:center}
+@container vw (max-width:680px){.abs div:nth-child(3){flex-direction:column;gap:0}}
+</style>
+
+<div class="app">
+  <aside class="L" id="L">
+    <div class="brand"><i id="bav">AI</i><div><b>Akinpelu Israel</b><small>Hybrid Engineer</small></div></div>
+    <nav class="nav" id="nav"></nav>
+    <div class="widget"><div class="wh"><span>Lagos, Nigeria</span><i></i></div>
+      <div class="clk"><b id="dial" aria-hidden="true"></b><div><strong id="wt">--:--</strong><small id="wd">West Africa Time</small></div></div>
+      <div class="r"><span>you've been here</span><span id="wu">00:00:00</span></div>
+      <div class="r"><span>folders / files</span><span id="wf">-</span></div></div>
+    <div class="strip" id="strip"></div>
+    <footer class="panel">
+      <button class="logo" id="start" aria-label="Menu">DJ</button>
+      <div class="task" id="task"></div>
+      <span class="tray" id="tray" title="Available for select projects"></span>
+      <button class="pb2" id="termb" aria-label="Terminal" title="Terminal"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></button>
+    </footer>
+  </aside>
+  <main class="R">
+    <div class="rtop"><button class="nb" id="bb" aria-label="Back" title="Back to the folder (Alt+←)">←</button><div class="path" id="path"></div><span class="sp"></span><input class="flt" id="flt" placeholder="filter…" aria-label="Filter"><div class="vt" id="vt"><button data-v="grid">▦ Grid</button><button data-v="list">☰ List</button></div><div class="tdots" id="tdots" title="Accent color"></div><button class="btn" id="ct">Contact</button></div>
+    <div class="view" id="view"></div>
+  </main>
+</div>
+<div id="menu"><div class="l" id="ml"></div><div class="dots tdots" id="mdots"></div></div>
+<div id="pal"><div class="pbx"><input id="pi" placeholder="Type a file, folder or command…" autocomplete="off" spellcheck="false"><div class="pl" id="pl"></div><div class="pf"><span>↑↓ navigate</span><span>↵ open</span><span>esc close</span></div></div></div>
+<div id="toast"></div><input type="file" id="bgf" accept="image/*" hidden>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let tT;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tT);tT=setTimeout(()=>t.classList.remove('on'),2400)};
+
+/* ================= animated background ================= */
+let LITE=false;
+(function(){
+  let lt=null;try{lt=localStorage.getItem('dj4-lite')}catch(e){}
+  LITE=lt===null?navigator.deviceMemory<=2:lt==='1';
+  document.documentElement.classList.toggle('lite',LITE);
+  const c=$('#bg'),x=c.getContext('2d'),mq=matchMedia('(prefers-reduced-motion:reduce)').matches;let W,H,P=[],col='79,140,255',mx=-999,my=-999,run=false,last=0;
+  const still=()=>mq||LITE;
+  function rs(){const dpr=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;c.width=W*dpr;c.height=H*dpr;c.style.width=W+'px';c.style.height=H+'px';x.setTransform(dpr,0,0,dpr,0,0);const n=Math.round(Math.min(LITE?36:64,W*H/17000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.28,vy:(Math.random()-.5)*.28}));paint();kick()}
+  function move(){for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}}
+  function paint(){x.clearRect(0,0,W,H);
+    for(let i=0;i<P.length;i++){const a=P[i];x.fillStyle=`rgba(${col},.75)`;x.beginPath();x.arc(a.x,a.y,1.6,0,6.283);x.fill();
+      for(let j=i+1;j<P.length;j++){const b=P[j],dx=a.x-b.x,dy=a.y-b.y,d=dx*dx+dy*dy;if(d<22000){x.strokeStyle=`rgba(${col},${.24*(1-d/22000)})`;x.lineWidth=1;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}}}
+  function loop(t){if(still()||document.hidden){run=false;return}if(t-last>=40){last=t;move();paint()}requestAnimationFrame(loop)}
+  function kick(){if(!run&&!still()&&!document.hidden){run=true;requestAnimationFrame(loop)}}
+  addEventListener('resize',rs);document.addEventListener('visibilitychange',kick);
+  window.bgColor=v=>{col=v;paint()};window.bgRefresh=()=>{paint();kick()};rs();
+})();
+function setLite(v){LITE=v;document.documentElement.classList.toggle('lite',v);try{localStorage.setItem('dj4-lite',v?'1':'0')}catch(e){}window.bgRefresh();toast('Lite mode '+(v?'on: animation stopped':'off'))}
+
+/* ================= data ================= */
+const G={
+ home:'<svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>',user:'<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></svg>',mail:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
+ site:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>',video:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg>',image:'<svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></svg>',flow:'<svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="12" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8.5 6h4a3 3 0 013 3v.5M8.5 18h4a3 3 0 003-3v-.5"/></svg>',book:'<svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3V4zM5 17a3 3 0 013-3h11"/></svg>',pin:'<svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',work:'<svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/></svg>',route:'<svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/></svg>',journal:'<svg viewBox="0 0 24 24"><path d="M6 3h11a2 2 0 012 2v16H8a2 2 0 01-2-2V3zM6 3v16M10 8h6M10 12h6"/></svg>',note:'<svg viewBox="0 0 24 24"><path d="M5 5h14M5 10h14M5 15h9M5 20h6"/></svg>',audio:'<svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>',photo:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M21 16l-5-5-8 8"/></svg>',client:'<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-4 3-6 7-6s7 2 7 6M17 5a3.5 3.5 0 010 7M22 20c0-3-1.5-5-4-5.7"/></svg>',term:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg>',search:'<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>'};
+const FLOW='<svg viewBox="0 0 200 116"><g fill="#4f8cff"><rect x="14" y="22" width="44" height="24" rx="5"/><rect x="78" y="46" width="44" height="24" rx="5" fill="#8b5cf6"/><rect x="142" y="22" width="44" height="24" rx="5"/><rect x="78" y="82" width="44" height="22" rx="5" opacity=".5"/></g><path d="M58 34h10q10 0 10 12M122 58q10 0 10-12 0-12 10-12M100 70v12" stroke="#8a97ab" stroke-width="2" fill="none"/></svg>';
+const EXT={md:'#a78bfa',txt:'#94a3b8',png:'#38bdf8',jpg:'#38bdf8',svg:'#38bdf8',mp3:'#818cf8',mp4:'#f43f5e',pdf:'#f472b6',json:'#22d3ee',html:'#fb923c',sh:'#e879f9'};
+const fileIco=name=>{const e=(name.split('.').pop()||'').toLowerCase(),c=EXT[e]||'#94a3b8';return `<svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 2h8l5 5v15H6z" fill="${c}" fill-opacity=".16" stroke="${c}" stroke-width="1.3" stroke-linejoin="round"/><path d="M14 2v5h5" fill="none" stroke="${c}" stroke-width="1.3"/></svg>`};
+/* ===== EDIT YOUR CONTACTS HERE (or in Supabase) ===== */
+const LINKS={work_email:'uxulisrael@gmail.com',email:'akinpeluisrael123@gmail.com',linkedin:'https://www.linkedin.com/in/akinpelu-favour-a0790026a/',youtube:'https://www.youtube.com/@Djisrael27',discord:''};
+/* paste from Supabase > Project Settings > API (public "anon"/"publishable" key only) */
+/* Supabase: paste Project URL and anon/publishable key here only. Never the service_role key. */
+const SB_URL='https://lcinnbdjfaqcfvrzxbov.supabase.co',SB_KEY='sb_publishable_01QJHCun3d5sjL1Wk_XoCg_vBHVXHa6',SB_OWNER='uxulisrael@gmail.com';
+let YT_URL=LINKS.youtube;
+const FOLD=[
+ {id:'websites',name:'Websites',title:"Websites I've built",c:'#4f8cff',k:'site'},
+ {id:'youtube',name:'YouTube',title:'YouTube',c:'#f43f5e',k:'video'},
+ {id:'graphics',name:'Graphics',title:'Graphics & design',c:'#a78bfa',k:'image'},
+ {id:'automation',name:'Automation',title:'Automation',c:'#22d3ee',k:'flow'},
+ {id:'ebooks',name:'Ebooks',title:'Ebooks',c:'#f472b6',k:'book'},
+ {id:'leads',name:'Lead',title:'Lead',c:'#fb923c',k:'pin'},
+ {id:'music',name:'Music',title:'Music',c:'#818cf8',k:'audio'},
+ {id:'photos',name:'Photos',title:'Photos',c:'#38bdf8',k:'photo'},
+ {id:'journal',name:'Journal',title:'Journal',c:'#2dd4bf',k:'journal'},
+ {id:'work',name:'Work',title:"Work I've done",c:'#f59e0b',k:'work'},
+ {id:'clients',name:'Clients',title:"Clients I've worked with",c:'#8b5cf6',k:'client'}];
+const PROJ=[
+ {id:'p-abm',file:'abm-business-hub.html',h:215,name:'ABM Business Hub',tag:'Live',i:'AB',d:'A platform connecting businesses, entrepreneurs and customers.',s:['HTML5','CSS3','JavaScript','Supabase'],u:'https://abm-business-hub.vercel.app'},
+ {id:'p-sh',file:'students-home.html',h:265,name:'Students Home',tag:'New',i:'SH',d:'Connects students with accommodation, events and community resources.',s:['HTML5','CSS3','JavaScript','Supabase','Silex'],u:'https://studentshome.name.ng'},
+ {id:'p-vel',file:'velora.html',h:330,name:'VELORA',tag:'New',i:'VL',d:'A fashion e-commerce website.',s:['Silex','HTML','CSS'],u:'https://velora-fashion-website.vercel.app/home'},
+ {id:'p-hh',file:'hearth-harvest.html',h:20,name:'Hearth & Harvest',tag:'New',i:'HH',d:'A food ordering and delivery platform.',s:['Silex','HTML','CSS'],u:'https://hearth-harvest-phi.vercel.app'},
+ {id:'p-ed',file:'expensedesk.html',h:185,name:'ExpenseDesk',tag:'AI',i:'ED',d:'Expense claims management for users and admins, built with Lovable AI.',s:['Lovable AI'],u:'https://claim-glee.lovable.app/login'}];
+const SAMP={
+ youtube:[['design-a-landing-page.mp4','Design a landing page'],['build-with-silex.mp4','Build a website with Silex'],['n8n-automation-basics.mp4','n8n automation basics'],['my-design-workflow.mp4','My design workflow']],
+ graphics:[['brand-kit.png','Brand kit'],['poster-01.png','Event poster'],['social-post.png','Social media post'],['logo-set.svg','Logo set']],
+ automation:[['lead-capture.n8n.json','Lead capture flow'],['invoice-flow.n8n.json','Invoice automation'],['email-followup.n8n.json','Email follow-up']],
+ ebooks:[['ebook-01.pdf','Ebook title'],['guide-01.pdf','Guide title']],
+ leads:[['lead-report-01.pdf','Lead research report'],['prospect-list-01.csv','Prospect list'],['case-study-01.md','Lead generation case study']],
+ work:[['project-work-01.png','Project work'],['graphic-work-01.png','Graphic work'],['lead-work-01.pdf','Lead generation work']],
+ music:[['track-01.mp3','Track one'],['track-02.mp3','Track two'],['track-03.mp3','Track three']],
+ photos:[['photo-01.jpg','Photo one'],['photo-02.jpg','Photo two'],['photo-03.jpg','Photo three'],['photo-04.jpg','Photo four']],
+ clients:[['client-01.txt','Client name'],['client-02.txt','Client name']]};
+const POSTS=[{id:'journey',title:'The journey of DJ Israel',date:'2022 – 2026',custom:'journey',body:['My journey started around 2022 when I became interested in cryptocurrency, investments and the digital financial world. This is the story of how I evolved into a Hybrid Engineer.']},
+{id:'other-side',title:'The other side of the journey',date:'The failures behind the progress',custom:'other',body:['Not every chapter was successful. Some taught me skills. Others taught me patience, caution, discipline and the importance of never giving up.']},
+{id:'tools',title:'My tools, technologies and how I work',date:'Tools and working philosophy',custom:'tools',body:['I want visitors to understand not just the names of my tools, but why I use them, what I use them for, and why my approach is different. I prefer visual development and solving problems through visual interfaces.']},
+{id:'names',title:'The story behind my names',date:'DJ Israel · ABM · Hybrid Engineer',custom:'names',body:['Each of my names has a different meaning, and none of them was chosen randomly. DJ Israel is my creative identity, ABM is my business identity, and Hybrid Engineer is my professional identity.']},
+{id:'experience',title:'Experience, expertise and working with me',date:'Working with me',custom:'exp',body:['Do you work with individuals, startups and established businesses? Yes. I have experience working with different types of clients and business needs. My goal is to understand what a client needs and find a suitable way to deliver it.']}];
+const JOURNEY=[
+['2022','The first exposure to the digital world',['My journey started around 2022 when I became interested in cryptocurrency, investments and the digital financial world.','This was my first exposure to exploring opportunities online, understanding digital markets and discovering how technology was changing different industries. It opened my curiosity about what people could build, create and achieve through the internet.'],[]],
+['2023','Discovering creativity and digital promotion',['This was when I began developing my creative skills. I started with graphic promotion, creating promotional designs and learning how visuals attract attention and communicate messages. After months of exploring it, I expanded into video editing and other parts of graphic design.','I was not trying to master everything at once. I was exploring different creative possibilities and building experience gradually.'],['Graphic promotion','Logo design','Graphic design','Video editing','Visual communication','Digital content creation']],
+['2024','Digital products, ebooks and marketing',['After building my creative foundation, I became interested in another side of the digital world.','Ebooks and digital publishing: I learned about ebooks, digital publishing and writing by creating, working with AI-assisted content processes and selling books. It was about understanding how digital books are developed, packaged, presented and sold.','Landing pages: I started exploring landing page design and tools such as GetResponse. This gave me a more business-focused approach to design, and I began to understand how a landing page presents an offer, captures potential customers and supports marketing.'],['Ebooks','Digital publishing','Landing pages','GetResponse']],
+['2024 – 2025','Lead generation and business research',['I dedicated months to studying how leads are found, researched, organised and developed into business opportunities. I went beyond simply collecting contacts.','This helped me understand how businesses find the people and organisations they want to reach.'],['Prospect research','Business identification','Lead sourcing','Business data','Customer targeting','Lead organisation','Outreach strategies']],
+['2025','From creative design to UX/UI and frontend',['I moved from creating visual designs to understanding how complete digital experiences are structured.','UX/UI design: I learned how to structure digital products around the people using them.','Frontend development: I started turning interfaces and concepts into working websites and applications, learning web structure, styling, interactions and responsive experiences. This was where creativity started meeting engineering.'],['UX/UI design','Frontend development','Responsive design']],
+['2026','Automation, backend development and AI',['I kept expanding beyond the frontend.','Automation: I explored how tools and applications can communicate and perform tasks automatically, with n8n, APIs, workflow automation and connected business processes.','Backend with AI: I explored Supabase, databases, authentication, realtime systems, storage and integrations, and began applying them to real projects, including Students Home and ABM Business Hub. These brought together design, frontend, backend, business thinking and automation.'],['n8n','APIs','Supabase','Authentication','Realtime','AI-assisted development']]];
+const OTHER=[
+['Chapter 01','Investment disappointment','The first financial lesson',['My early exposure to cryptocurrency and investments introduced me to the digital financial world. But things did not go as expected. I experienced an investment crash and learned that opportunities in the financial world also come with risks.','It was disappointing, but it changed how I approached investments. It taught me to be more careful and strategic when evaluating financial opportunities.'],['Never approach investments without understanding the risks.','Research before committing money.','Understand the difference between opportunities and speculation.','Never assume that every promising investment is safe.']],
+['Chapter 02','Hundreds of designs, but little recognition','2023 · Graphic design',['The work was there, but appreciation was not always there. During my graphic design journey I created numerous logos and designs for clients, almost a hundred designs, improving through repetition and experience.','However, I ran into scams, fake payment confirmations and fraudulent transactions. There were times when I had already put my time and creativity into work without receiving the payment I expected. It was frustrating to realise that not everyone who approaches you with a project has genuine intentions.','One thing those experiences could not take away was the knowledge I had gained. Every design made me better. Every project gave me another opportunity to improve.'],['Verify payments before releasing completed work.','Be more careful when dealing with clients.','Understand the importance of protecting creative work.','Never allow a bad experience to destroy your creativity.']],
+['Chapter 03','My first leads were not good enough','2024 · Lead generation',['Learning something and delivering professional results are two different things. When I started learning lead generation I dedicated months to understanding the process, but my first attempts were not impressive.','The leads I generated did not meet my client\'s expectations. The client became unhappy, and I realised that what I thought was good enough was not necessarily good enough for the person paying for the service.','That experience could have discouraged me. Instead I kept studying, researching, testing and improving, and became more careful about lead quality, verification and accuracy. I did not become better overnight. It was a process of continuous improvement.'],['Quality matters more than quantity.','A lead must meet the client\'s actual requirements.','Verification is important.','Feedback is an opportunity to improve.','Keep learning even when your first results are not impressive.']],
+['Chapter 04','Design was not always appreciated','2025 · UX/UI design',['Moving into UX/UI introduced another challenge. Sometimes I created designs and still felt that something was not right. There were moments when the response to my work was not encouraging, and I questioned my own ability and wondered whether I was progressing in the right direction.','But I continued exploring layouts, interfaces, user experiences and different approaches to digital product design. I learned that improvement sometimes means accepting that your current work can be better.'],['Design is more than making something beautiful.','User experience matters.','Feedback can expose weaknesses.','Your first design does not have to be your final design.','Creativity grows through experimentation.']],
+['Chapter 05','Frontend development: thinking beyond the obvious','2025 · Frontend development',['Understanding how to turn a design into a functional website was not always straightforward. There were problems, limitations and moments when I had to rethink how I approached a task.','One experience stayed with me. During a development session with AI, the AI suggested that I needed to use code to complete a particular implementation. I challenged that approach, explained that I did not want to use code for it, and kept reasoning through another method. Eventually the AI acknowledged that my approach showed developer-style thinking.','That moment meant something to me. Not because I had defeated AI, but because I realised I was beginning to think independently about problems instead of simply following instructions generated by a tool.'],['Do not depend entirely on AI.','Understand the problem before choosing a solution.','Learn to reason through technical challenges.','Sometimes a different approach is better.','Tools should support your thinking, not replace it.']],
+['Chapter 06','Automation and backend: still learning','2026 · Automation, backend and AI',['Moving into automation and backend development introduced another level of complexity. I started exploring how applications communicate, how databases work, how authentication is handled and how services are integrated.','I met challenges on real projects, including Students Home and ABM Business Hub. Not everything worked the first time. There were bugs, integration problems and database issues that sent me back to find out what went wrong. But I kept working through them.'],['Software development requires patience.','Understanding systems is more important than memorising instructions.','Debugging is part of engineering.','AI is useful, but understanding what it produces is essential.','Every project introduces another opportunity to learn.']]];
+const COMMON=['I do not tell these stories because I want people to feel sorry for me. I tell them because they are part of my development.','The investment experience taught me caution. The graphic design experience taught me to protect my work and improve my creativity. The lead generation experience taught me that delivering quality requires more than simply completing a task. UX/UI taught me to accept criticism and improve my designs. Frontend development taught me to think independently. Automation and backend development continue to teach me patience, problem-solving and technical understanding.','Every chapter introduced a different problem, and every problem gave me another reason to improve.'];
+const PHIL=['I do not claim to be the best designer, developer, marketer or engineer. I still have a lot to learn. I make mistakes. I encounter challenges. Sometimes I have to start again.','But I have something I never want to lose: the inspiration to imagine and create new things. I enjoy exploring possibilities, connecting different ideas and finding ways to turn imagination into something real.','My difference is not that I know everything. It is that I am willing to learn what I do not know to create what I imagine.'];
+const IL={
+chain:'<rect x="10" y="35" width="52" height="30" rx="8"/><rect x="74" y="35" width="52" height="30" rx="8" class="f"/><rect x="138" y="35" width="52" height="30" rx="8"/><path d="M62 50h12M126 50h12"/>',
+video:'<rect x="14" y="10" width="172" height="54" rx="8"/><path class="fl" d="M92 27l22 10-22 10z"/><path d="M14 80h172M30 74v12M70 74v12M110 74v12M150 74v12"/><rect x="40" y="75" width="46" height="10" rx="3" class="f"/>',
+map:'<path d="M10 20h180M10 50h180M10 80h180M50 8v84M100 8v84M150 8v84" style="opacity:.3"/><circle cx="50" cy="38" r="8" class="f"/><circle cx="108" cy="60" r="8" class="f"/><circle cx="154" cy="30" r="8" class="f"/><path d="M50 46v10M108 68v10M154 38v10"/>',
+wire:'<rect x="30" y="8" width="140" height="84" rx="8"/><path d="M30 24h140"/><rect x="40" y="34" width="56" height="48" rx="5" class="f"/><path d="M108 38h52M108 50h40M108 62h52M108 74h30"/>',
+visual:'<rect x="12" y="14" width="84" height="72" rx="8"/><rect x="22" y="24" width="30" height="20" rx="4" class="f"/><rect x="58" y="24" width="28" height="20" rx="4"/><rect x="22" y="52" width="64" height="24" rx="4"/><text x="148" y="58" text-anchor="middle" class="tx">&lt;/&gt;</text><path d="M100 50h14" style="opacity:.6"/>',
+flow:'<circle cx="26" cy="50" r="14" class="f"/><rect x="76" y="20" width="48" height="26" rx="8"/><rect x="76" y="56" width="48" height="26" rx="8"/><circle cx="174" cy="50" r="14" class="f"/><path d="M40 50l36-17M40 50l36 19M124 33l36 17M124 69l36-19"/>',
+db:'<ellipse cx="100" cy="22" rx="46" ry="12" class="f"/><path d="M54 22v52c0 7 20 12 46 12s46-5 46-12V22M54 48c0 7 20 12 46 12s46-5 46-12"/>',
+wave:'<path d="M10 50h20M170 50h20"/><path d="M30 50v-8M40 50v-22M50 50v-34M60 50v-14M70 50v-28M80 50v-40M90 50v-18M100 50v-30M110 50v-12M120 50v-36M130 50v-20M140 50v-30M150 50v-10M160 50v-16" style="opacity:.9"/><path d="M30 50v8M40 50v22M50 50v34M60 50v14M70 50v28M80 50v40M90 50v18M100 50v30M110 50v12M120 50v36M130 50v20M140 50v30M150 50v10M160 50v16" style="opacity:.45"/>',abm:'<rect x="56" y="12" width="88" height="76" rx="14" class="f"/><text x="100" y="62" text-anchor="middle" class="tx" style="font-size:34px">ABM</text>',hybrid:'<circle cx="76" cy="50" r="30" class="f"/><circle cx="124" cy="50" r="30" class="f"/><circle cx="100" cy="50" r="30"/>',cloud:'<path d="M52 70a20 20 0 010-40 28 28 0 0154-8 24 24 0 0138 22 18 18 0 01-4 26z" class="f"/><text x="100" y="58" text-anchor="middle" class="tx">&gt;_</text>'};
+const ilu=k=>`<svg class="ill" viewBox="0 0 200 100" aria-hidden="true">${IL[k]}</svg>`;
+const TOOLS=[
+['2022','My technology journey','chain',['My first exposure to technology came through blockchain, digital platforms and investment-related tools. I explored how blockchain-based platforms worked and became interested in the opportunities technology could create.','That experience introduced me to a world beyond ordinary digital content and gradually increased my interest in technology.'],[]],
+['2023 – 2024','Creative production and promotion','video',['I used these tools to create promotional content, edit videos, develop graphics and promote products and services. Facebook also became an important part of my promotional experience, helping me develop and maintain an active page with visibility and audience engagement.'],['CapCut and InShot: video editing.','Graphic design and logo creation tools.','Facebook: promotional campaigns and audience building.','GetResponse: promotional campaigns and marketing activities.']],
+['2024 onward','Lead generation and prospect research','map',['Lead generation required a different collection of tools. I explored methods of identifying businesses, researching potential customers and collecting relevant business information.','I do not believe lead generation is just about collecting hundreds of contacts. Understanding the prospect and verifying information are equally important.'],['Google Maps: business discovery and location research.','Chrome extensions: prospect research and data collection.','Business directories: finding potential companies.','Spreadsheet tools: organising and managing leads.','Image search and reverse-image research tools: supporting business and identity research where relevant.']],
+['2025','UX/UI design','wire',['Primary tool: Figma. I use Figma to explore interface ideas, design layouts, structure user experiences and develop visual concepts for digital products.','My approach focuses on understanding how a user should interact with a website or application before moving into implementation.'],[]],
+['2025 onward','Frontend development','visual',['This is where I developed an interesting working approach. I separate my frontend workflow into two methods.','Approach 01, visual and low-code development. Tool: Framer. I use visual development to design and build websites through interfaces, components, layouts and visual controls. This lets me concentrate on the experience, structure and appearance without manually writing every implementation detail.','Approach 02, code-aware frontend development. Tool: Silex. I use Silex for more involved frontend work, including website structures, custom styling, components and interactive functionality. I can work with HTML, CSS, JavaScript and Tailwind CSS when a project requires them, while still preferring a visual-first workflow.'],['HTML: page structure.','CSS: styling and layouts.','JavaScript: interactions and functionality.','Tailwind CSS: utility-based styling where supported or integrated.']],
+['2026','Automation','flow',['Tools: n8n and Make.com. I use visual automation platforms to connect applications, create workflows and reduce repetitive business processes. I enjoy visual automation because I can see how different processes connect and understand the workflow as a system.'],['Connecting applications through integrations.','Working with APIs.','Creating automated workflows.','Connecting business processes.','Exploring AI-powered automation.']],
+['2026','Backend development and AI','db',['I use AI alongside backend technologies to understand problems, plan implementations, develop database structures and work through technical challenges. Supabase provides the backend infrastructure, while AI helps me reason through the implementation and development process.'],['Supabase: backend infrastructure, databases, authentication, storage and realtime functionality.','ChatGPT: AI assistance, planning, technical reasoning and implementation.','Claude: additional AI assistance and development workflows.']]];
+const WHYV=['I do not dislike technology. I do not dislike programming. And I do not consider visual development inferior to traditional coding. My preference is visual problem-solving. I enjoy seeing what I am creating, arranging components, connecting systems and understanding how everything fits together.','Traditional development often means writing instructions in a programming language to achieve a result. Visual development gives you interfaces that achieve many of the same results through controls, components, configurations and workflows. Both approaches can produce functional digital products.','The important thing is understanding what you are building, why you are building it and whether the final result works. I am not against code. I simply do not want writing code to be my default answer to every problem.'];
+const CMP=[['Write HTML manually','Arrange visual elements'],['Write CSS manually','Adjust visual styling'],['Write JavaScript','Configure interactions or use custom scripts'],['Write integrations','Connect services visually'],['Manage code structures','Manage components and workflows']];
+const NEXT=['Linux administration and terminal commands.','File systems and permissions.','Networking fundamentals.','Servers and deployment.','Cloud infrastructure.','Docker and containerisation.','Server management.','Cloud security.','Monitoring and troubleshooting.','Infrastructure automation.'];
+const NAMES=[
+['01','DJ Israel: more than just a name','wave',['My connection with music started around 2022. I had an interest in music, particularly music production, and an educational direction connected to music. I began using the name DJ Israel.','There is something people might misunderstand about this name. Although it starts with DJ, I do not necessarily identify myself as a traditional disc jockey. My interest and creative direction are more connected to music production.','I spent quite some time searching for a name that could represent me. I wanted something distinctive, memorable and personal. Eventually DJ Israel became the name I connected with. I liked it, I embraced it, and it became part of my identity. That is why you will find DJ Israel across my creative platforms, projects and online presence.','My music education: I pursued formal music education at a college in Osun State, Nigeria, graduating around 2025. My qualification is still being processed. Music is another important part of my creative background, even though my professional interests have expanded into technology and engineering.'],[]],
+['02','ABM: Affiliated Business Marketer','abm',['ABM represents another side of my identity. It came from my interest in business, marketing and the way I approach opportunities.','I eventually adopted ABM as a business identity and used it as the name behind my business activities. It is also the identity behind my ABM Business Hub project. You can find the ABM name across my business-related platforms and online presence. For me, ABM represents the business and marketing side of what I do.'],[]],
+['03','Hybrid Engineer: my professional identity','hybrid',['This is where the different parts of my journey come together. For a long time I was trying to find a professional title that properly represented my abilities. I had explored graphic design, video editing, writing, landing pages, UX/UI, frontend development and automation.','But I realised that calling myself only a frontend engineer did not fully represent what I was becoming. Frontend development was just one part of my knowledge. I was also exploring backend technologies, automation, AI integrations, creative production and business systems. At some point I considered calling myself a designer-developer, but that did not feel right either. I wanted a title that represented the combination of different disciplines. That was when I settled on Hybrid Engineer.','Why Hybrid? The word Hybrid represents the combination of different skills, technologies and disciplines. I do not operate from just one creative or technical direction. The word Engineer represents my interest in understanding systems, solving problems and building functional solutions.'],['Creative thinking.','Graphic and visual design.','UX/UI design.','Frontend development.','Backend development.','Automation.','AI integration.','Business and marketing knowledge.']]];
+const FULLH=['The term Full Hybrid Engineer is an expression I use to describe the broader combination of my frontend, backend, automation and creative capabilities.','A traditional full-stack developer generally works across frontend and backend development. My Hybrid Engineer identity is broader because it also incorporates creative production, product design, business knowledge and automation.','I do not need to claim that I know everything to embrace the identity. I am still learning and developing my abilities. But I recognise the value of bringing different disciplines together.'];
+const THREE=[['DJ Israel','Creative identity','Music · Production · Creativity'],['ABM','Business identity','Affiliated Business Marketer · Business · Marketing'],['Hybrid Engineer','Professional identity','Design · Development · Automation · AI · Engineering']];
+const WHYN=['People sometimes ask me how I came up with these names. They are three different parts of my identity.','DJ Israel is my creative identity. My connection with music started around 2022, and although I am more focused on music production than traditional DJing, I loved the name and eventually made it my identity across my platforms.','ABM, meaning Affiliated Business Marketer, is my business identity. It represents my interest in business and marketing and became the name behind my business activities.','Hybrid Engineer is my professional identity. I chose this name because I realised that my abilities went beyond frontend development or design alone. I was combining creative skills, UX/UI, frontend, backend, automation, AI and business knowledge. I did not want to restrict myself to one professional label when my interests and abilities crossed different disciplines.','I am not claiming to be perfect or to know everything. I am still learning, improving and exploring. But I enjoy creating things, connecting ideas and finding solutions through different technologies.'];
+const QA=[
+['Do you work with individuals, startups and established businesses?',['Yes. I have experience working with different types of clients and business needs.','My first successful service experience was through Fiverr, where I offered promotional services. I later expanded into lead generation and business promotion, helping businesses with prospect research and finding potential customers.','My goal is to understand what a client needs and find a suitable way to deliver it.'],['Business and service promotion.','Lead generation and prospect research.','Real estate-related promotion.','Google Business Profile and Google review-related work.','Graphic design and promotional materials.','Landing page design.','Website design and development.']],
+['Can I hire you for a specific project?',['Yes. You can hire me for a specific project, whether it involves design, website development, lead generation, promotion or other services within my working capabilities.','I am also open to discussing project requirements before deciding on the best approach.'],[]],
+['Do you offer automation and AI integration services?',['Yes. I work with automation tools and AI technologies, including n8n, Make.com and AI-assisted workflows.','I am still developing my expertise in this area, but I can work on suitable automation and integration projects depending on their complexity.'],[]]];
+const SKILLS=[['Frontend development',95],['Lead generation',85],['UX/UI design',80],['Graphic design',65],['Backend development',55],['Automation',45]];
+const DIFF=['I do not consider myself the best designer, the best developer, the best marketer or the best engineer. I am not perfect, and I still have a lot to learn.','But I value one thing about myself: I have the inspiration to create new things. I enjoy exploring ideas, looking at possibilities and imagining how different technologies and disciplines can come together to produce something that does not already exist.','I do not always start from what I already know. Sometimes I start with an idea, research what is possible, learn what I need and experiment until I can bring it closer to reality. I do not want to be limited by one skill, one industry or one way of thinking. I want to keep learning, connecting knowledge and creating.'];
+const HYBRID=['Creative production and graphic design','Video editing and visual communication','Ebook and digital publishing knowledge','Marketing and lead generation','UX/UI and frontend development','Automation and system integration','Backend development and AI'];
+const N={};const mk=o=>(N[o.id]=o);
+mk({id:'home',type:'page',name:'Home'});mk({id:'empty',type:'page',name:'Empty'});mk({id:'about',type:'page',name:'About me'});mk({id:'contact',type:'page',name:'Contact'});mk({id:'terminal',type:'page',name:'Terminal'});mk({id:'only',type:'page',name:'Owner area'});
+FOLD.forEach(f=>{
+  const kids=f.id==='websites'?PROJ.map(p=>mk({id:p.id,name:p.file,title:p.name,type:'file',kind:'project',p,parent:f.id,k:'site'})):
+    f.id==='journal'?POSTS.map(p=>mk({id:'journal/'+p.id,name:p.id+'.md',title:p.title,type:'file',kind:'post',post:p,parent:'journal',k:'journal'})):
+    (SAMP[f.id]||[]).map(([file,title])=>mk({id:f.id+'/'+file,name:file,title,type:'file',kind:'sample',parent:f.id,k:f.k}));
+  mk({...f,type:'dir',kids:kids.map(k=>k.id)});
+});
+const hueOf=n=>{if(n.p)return n.p.h;let s=0;for(const ch of n.id)s=(s*31+ch.charCodeAt(0))%360;return s};
+const tint=c=>`background:${c}2e;color:${c}`;
+const ico=(k,c)=>`<span class="ic" style="${tint(c)}">${G[k]}</span>`;
+
+/* ================= thumbnails ================= */
+const mock=p=>p.img?IMG(p.img):`<div class="bro" style="--h:${p.h}"><div class="bar"><i></i><i></i><i></i><span class="url">${esc(p.u.replace(/^https?:\/\//,'').replace(/\/$/,''))}</span></div><div class="pg"><div class="nv2"><i></i><i></i><i></i><b></b></div><div class="hr">${esc(p.i)}</div><div class="cd"><i></i><i></i><i></i></div></div></div>`;
+function thumb(n){
+  if(n.it&&(n.it.image||isImg(n.it.url)||ytThumb(n.it.url)))return IMG(n.it.image||(isImg(n.it.url)?n.it.url:ytThumb(n.it.url)));
+  const h=hueOf(n),st=`style="--h:${h}"`;
+  switch(n.k){
+   case'site':return n.p?mock(n.p):'';
+   case'video':return `<div class="t video" ${st}><span class="play"></span></div>`;
+   case'work':case'image':return `<div class="t image" ${st}><i></i><i></i><i></i></div>`;
+   case'photo':return `<div class="t photo" ${st}><svg viewBox="0 0 200 100" preserveAspectRatio="none"><path d="M0 100V60l40-30 35 35 30-25 45 40 50-30v50z" fill="rgba(0,0,0,.35)"/><path d="M0 100V78l50-22 40 24 40-14 70 26v8z" fill="rgba(0,0,0,.5)"/></svg></div>`;
+   case'flow':return `<div class="t flow">${FLOW}</div>`;
+   case'book':return `<div class="t book" ${st}><div class="bkc">${esc(n.title)}</div></div>`;
+   case'pin':case'note':return `<div class="t note"><i></i><i></i><i></i><i></i><i></i></div>`;
+   case'audio':return `<div class="t audio"><div class="rec"></div><div class="wave">${Array.from({length:28},(_,i)=>`<i style="height:${20+Math.abs(Math.sin(i*1.3+h))*80}%"></i>`).join('')}</div></div>`;
+   case'client':return `<div class="t client" ${st}><div class="av">${G.user}</div></div>`;
+  }return '';
+}
+function postCard(n){const p=n.post,b=el('button','card pc',`<div class="meta"><small></small><h3></h3><p></p></div>`);$('small',b).textContent=p.date+(p.sample?' · sample':'');$('h3',b).textContent=p.title;$('p',b).textContent=p.body[0];b.onclick=()=>nav(n.id);return b}
+function playBtn(n){const a=el('a','ytp','▶');a.href=n.it?n.it.url:YT_URL;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label','Play on YouTube');a.onclick=e=>e.stopPropagation();return a}
+const ytThumb=u=>{const m=/(?:youtu\.be\/|[?&]v=|\/shorts\/|\/live\/|\/embed\/)([\w-]{11})/.exec(u||'');return m?`https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg`:''};
+function card(n){if(n.kind==='post')return postCard(n);
+  const smp=n.kind==='sample'&&!n.it,yt=n.parent==='youtube',b=el(yt?'div':'button','card',`<div class="th">${thumb(n)}${smp?'<span class="smp">sample</span>':''}</div><div class="meta"><h3></h3><p></p></div>`);
+  $('h3',b).textContent=n.title||n.name;
+  $('p',b).textContent=n.kind==='project'?n.p.d:(n.parent==='youtube'?'Watch on YouTube ↗':n.parent==='ebooks'?'View · Download':n.name);
+  if(n.it){$('p',b).textContent=n.it.description||(yt?'Watch on YouTube ↗':'Open')}
+  b.onclick=()=>nav(n.id);if(yt){b.tabIndex=0;b.setAttribute('role','button');b.onkeydown=e=>{if(e.key==='Enter'&&e.target===b)nav(n.id)};$('.th',b).appendChild(playBtn(n))}return b;
+}
+
+/* ================= state + navigation ================= */
+let cur='home',hist=['home'],hp=0,flt='',vm='grid';
+try{vm=localStorage.getItem('dj4-vm')||'grid'}catch(e){}
+function nav(id,push=true){
+  if(!N[id])return;
+  if(push){hist=hist.slice(0,hp+1);if(hist[hp]!==id){hist.push(id);hp=hist.length-1}}
+  cur=id;flt='';$('#flt').value='';$('#menu').classList.remove('on');$('#sres')&&$('#sres').classList.remove('on');render(true);
+}
+const back=()=>{const n=N[cur];if(n.parent)nav(n.parent);else if(cur!=='home')nav('home')};
+const parentOf=id=>N[id]&&N[id].parent;
+
+/* ================= render: sidebar, strip, bar ================= */
+function renderNav(){
+  const nv=$('#nav');nv.innerHTML='';
+  const row=(id,label,k,c,count)=>{const b=el('button','nr'+(cur===id||parentOf(cur)===id?' on':''),`${ico(k,c)}<span class="nm"></span>${count!=null?`<span class="ct">${count}</span>`:''}`);$('.nm',b).textContent=label;b.onclick=()=>nav(id);nv.appendChild(b)};
+  row('home','Home','home','#4f8cff');row('about','About me','user','#a78bfa');
+  nv.appendChild(el('div','nl','Folders'));FOLD.forEach(f=>row(f.id,f.name,f.k,f.c,N[f.id].kids.length));
+  nv.appendChild(el('div','nl','Reach me'));row('contact','Contact','mail','#8b5cf6');
+  const fi=Object.values(N).filter(n=>n.type==='file').length;$('#wf').textContent=FOLD.length+' / '+fi;
+}
+function renderStrip(){
+  const s=$('#strip');s.innerHTML='';
+  const add=(id,label,k,c)=>{const b=el('button','blk'+(cur===id||parentOf(cur)===id?' on':''),`${ico(k,c)}<span class="lb2"></span>`);$('.lb2',b).textContent=label;b.onclick=()=>nav(id);s.appendChild(b)};
+  add('home','Home','home','#4f8cff');FOLD.forEach(f=>add(f.id,f.name,f.k,f.c));add('about','About','user','#a78bfa');add('contact','Contact','mail','#8b5cf6');
+  const on=$('.blk.on',s);if(on)s.scrollTo({left:on.offsetLeft-10,behavior:'auto'});
+}
+function renderTask(){
+  const t=$('#task'),n=N[cur];t.innerHTML='<span></span>'+(cur!=='empty'?'<button class="x" aria-label="Close" title="Close">✕</button>':'');
+  $('span',t).textContent=cur==='empty'?'desktop':(n.type==='dir'?n.name+'/':n.name);const x=$('.x',t);if(x)x.onclick=()=>nav('empty');
+}
+function renderTop(){
+  const p=$('#path');p.innerHTML='';const home=el('button','','~/portfolio');home.onclick=()=>nav('home');p.appendChild(home);
+  const n=N[cur];if(cur!=='home'&&cur!=='empty'){if(n.parent){p.appendChild(el('em','','/'));const b=el('button','',n.parent);b.onclick=()=>nav(n.parent);p.appendChild(b)}p.appendChild(el('em','','/'));p.appendChild(el('button','',n.name))}
+  $('#bb').disabled=cur==='home';
+  const isDir=n.type==='dir';$('#flt').style.display=isDir?'':'none';$('#vt').style.display=isDir?'':'none';
+  $$('#vt button').forEach(b=>b.classList.toggle('on',b.dataset.v===vm));
+}
+
+/* ================= render: views ================= */
+const chipsH=a=>`<div class="chips">${a.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div>`;
+function render(reset){
+  renderNav();renderStrip();renderTask();renderTop();
+  if(token&&cur!=='only')endSession();
+  const v=$('#view'),y=v.scrollTop;v.innerHTML='';v.classList.remove('emp');const n=N[cur];
+  if(n.type==='dir')viewDir(v,n);else if(n.type==='file')(n.kind==='project'?viewProject:n.kind==='post'?viewPost:viewSample)(v,n);else({empty:viewEmpty,home:viewHome,about:viewAbout,contact:viewContact,terminal:viewTerm,only:viewOnly}[n.id])(v);
+  wirePhoto(v);avatar();v.style.scrollBehavior='auto';v.scrollTop=reset?0:y;v.style.scrollBehavior='';
+}
+function aboutBlock(){return `<div class="ab"><div class="phot">${PHOTO?`<img src="${PHOTO}" alt="Akinpelu Israel">`:'<div class="pph">AI</div>'}</div><div class="abc"><div class="abg"><div><h2>About me</h2><p class="abp">I'm Akinpelu Israel, a UI/UX designer and front-end developer from Nigeria. I build fast, scalable and visually engaging web experiences, working between design and code: product thinking, visual systems, front-end engineering and automation. I also have a formal music education. This page is everything about me and my work in one place.</p><div class="nf"><span class="h"><b>israel</b>@<b>portfolio</b></span><br>──────────────────<br><b>role</b>     Hybrid Engineer<br><b>focus</b>    UI/UX · Frontend · Automation<br><b>stack</b>    Figma · Framer · Silex · n8n<br><b>backend</b>  Supabase<br><b>music</b>    college in Osun State<br><b>status</b>   available for select projects</div></div>
+  <div><div class="abs"><div><b>3+</b><span>years shipping</span></div><div><b>11+</b><span>projects</span></div><div><b>7+</b><span>works done for clients</span></div></div><span class="lb">Tools</span>${chipsH(['Figma','Framer','Silex','n8n','Supabase','HTML / CSS / JS','AI tools'])}<span class="lb">Services</span>${chipsH(['Product design','UI engineering','Design systems','Branding','AI','Automation','Lead generation'])}<span class="lb">Also</span>${chipsH(['Music education','Content creator','Writer'])}</div></div><a class="frm" href="https://djisrael.framer.website/" target="_blank" rel="noopener"><div><b>My Framer website</b><small>djisrael.framer.website</small></div><span>Visit ↗</span></a></div></div>`}
+function contactBlock(){return `<div class="ct1"><h2>Let's work together</h2><p>Usually replies within 24 hours.</p>${[['Work email',LINKS.work_email],['Email',LINKS.email]].map(([l,m])=>`<div class="kr"><span>${l}</span><span><a href="mailto:${esc(m)}">${esc(m)}</a></span><button class="btn g" data-c="${esc(m)}" data-m="Email copied">Copy</button></div>`).join('')}<div class="kr"><span>WhatsApp</span><span>08135457403</span><button class="btn g" data-c="08135457403" data-m="Number copied">Copy</button></div><div class="kr"><span>Location</span><span>Nigeria · remote</span></div><div class="row" style="margin-top:18px">${[['LinkedIn',LINKS.linkedin],['YouTube',LINKS.youtube],['Discord',LINKS.discord]].filter(x=>x[1]).map(([l,u])=>`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${l}</a>`).join('')}</div></div>`}
+function wireCopy(root){$$('[data-c]',root).forEach(b=>b.onclick=()=>copy(b.dataset.c,b.dataset.m))}
+function copy(t,m){try{navigator.clipboard.writeText(t).then(()=>toast(m),()=>toast('Select and copy it manually'))}catch(e){toast('Select and copy it manually')}}
+
+function viewHome(v){
+  const hero=el('div','hero',`<div class="k">Hybrid Engineer · Nigeria</div><h1>Akinpelu Israel</h1><p>UI/UX designer and front-end developer. Websites, videos, graphics, automation and more, all in one place.</p>
+  <div class="sbox">${G.search}<input id="hs" placeholder="Search my work, projects…" autocomplete="off" spellcheck="false" aria-label="Search"><div class="sres" id="sres"></div></div>
+  <div class="short" id="short"></div>`);
+  v.appendChild(hero);
+  const sh=$('#short',hero);
+  [...FOLD.map(f=>[f.id,f.name,f.k,f.c]),['about','About','user','#a78bfa'],['contact','Contact','mail','#8b5cf6']].forEach(([id,l,k,c])=>{const b=el('button','sh1',`${ico(k,c)}<span class="lb2"></span>`);$('.lb2',b).textContent=l;b.onclick=()=>nav(id);sh.appendChild(b)});
+  wireSearch($('#hs',hero),$('#sres',hero));
+  const a=el('div','sec',`<div class="sech"><h2>About me</h2><button class="see">See more →</button></div>${aboutBlock()}`);$('.see',a).onclick=()=>nav('about');v.appendChild(a);
+  FOLD.forEach(f=>{const d=N[f.id],s=el('div','sec',`<div class="sech">${ico(f.k,f.c)}<h2></h2><button class="see">See all →</button></div><div class="row3"></div>`);$('h2',s).textContent=f.title;$('.see',s).onclick=()=>nav(f.id);
+    d.kids.slice(0,3).forEach(k=>$('.row3',s).appendChild(card(N[k])));v.appendChild(s)});
+  const c=el('div','sec',`<div class="sech"><h2>Contact</h2></div>${contactBlock()}<div style="height:10px"></div>`);wireCopy(c);v.appendChild(c);
+}
+function wireSearch(inp,box){
+  let sel=0,res=[];
+  const all=()=>Object.values(N).filter(n=>n.type==='file'||n.type==='dir');
+  const draw=()=>{const q=inp.value.toLowerCase().trim();box.innerHTML='';if(!q){box.classList.remove('on');return}
+    res=all().filter(n=>(n.name+' '+(n.title||'')+' '+(n.p?n.p.d+' '+n.p.s.join(' '):'')).toLowerCase().includes(q)).slice(0,7);sel=0;
+    if(!res.length){box.innerHTML='<div style="padding:14px 18px;color:var(--mute);font:13px var(--mono)">No results</div>';box.classList.add('on');return}
+    res.forEach((n,i)=>{const f=n.type==='dir'?n:N[n.parent],b=el('button',i===0?'on':'',`${ico(f.k,f.c)}<span class="lb2"></span><small></small>`);$('.lb2',b).textContent=n.type==='dir'?n.name+'/':(n.title||n.name);$('small',b).textContent=n.type==='dir'?'folder':n.parent;b.onclick=()=>nav(n.id);box.appendChild(b)});box.classList.add('on')};
+  inp.oninput=draw;inp.onfocus=draw;
+  inp.onkeydown=e=>{if(!res.length)return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+res.length)%res.length;$$('button',box).forEach((b,i)=>b.classList.toggle('on',i===sel))}else if(e.key==='Enter')nav(res[sel].id);else if(e.key==='Escape')box.classList.remove('on')};
+  document.addEventListener('click',e=>{if(!e.target.closest('.sbox'))box.classList.remove('on')});
+}
+function viewDir(v,n){
+  const pad=el('div','pad');v.appendChild(pad);
+  const kids=n.kids.map(k=>N[k]).filter(k=>!flt||(k.name+' '+k.title).toLowerCase().includes(flt));
+  pad.appendChild(el('div','fh',`<h1></h1><small>${kids.length} ${kids.length===1?'item':'items'}</small>`));$('h1',pad).textContent=n.name;
+  if(n.id==='youtube'){const yb=el('a','btn','Visit my channel ↗');yb.href=YT_URL;yb.target='_blank';yb.rel='noopener';yb.style.marginLeft='auto';$('.fh',pad).appendChild(yb)}
+  if(!kids.length){pad.appendChild(el('div','ghost','<b>No files match</b>Try a different filter.'));return}
+  if(vm==='list'){const t=el('table');t.innerHTML='<tr><th>Name</th><th>File</th><th>Details</th></tr>';
+    kids.forEach(k=>{const r=el('tr','rw',`<td></td><td>${esc(k.name)}</td><td>${k.kind==='project'?esc(k.p.s.join(' · ')):k.it?esc(k.it.description||''):'sample'}</td>`);$('td',r).textContent=k.title;r.onclick=()=>nav(k.id);t.appendChild(r)});pad.appendChild(t);return}
+  const g=el('div','grid');kids.forEach(k=>g.appendChild(card(k)));pad.appendChild(g);
+}
+function viewProject(v,n){
+  const p=n.p,pad=el('div','pad');v.appendChild(pad);
+  pad.appendChild(el('div','ph',`<button class="btn g" id="pb">← Websites</button><h1></h1><span class="tag" style="margin:0">${esc(p.tag)}</span><span class="sp"></span><a class="btn fb" href="${esc(p.u)}" target="_blank" rel="noopener">Visit live site ↗</a>`));
+  $('h1',pad).textContent=p.name;$('#pb',pad).onclick=()=>nav('websites');
+  const i=PROJ.indexOf(p),nx=PROJ[(i+1)%PROJ.length];
+  pad.appendChild(el('div','pj',`<div class="stage"><div class="th2">${mock(p)}</div></div><div class="info"><span class="lb" style="margin-top:0">About</span><p>${esc(p.d)}</p><span class="lb">Built with</span>${chipsH(p.s)}<span class="lb">Details</span><div class="kv"><span>file</span><span>${esc(p.file)}</span></div><div class="kv"><span>type</span><span>website</span></div><div class="kv"><span>status</span><span>${esc(p.tag)}</span></div><div class="kv"><span>url</span><span>${esc(p.u.replace(/^https?:\/\//,''))}</span></div><div class="row" style="margin-top:16px"><a class="btn fb" href="${esc(p.u)}" target="_blank" rel="noopener">Visit live site ↗</a><button class="btn fb g" id="pn">Next: ${esc(nx.name)} →</button></div></div>`));
+  $('#pn',pad).onclick=()=>nav(nx.id);
+}
+function fileLinks(n,f){
+  const view=f.id==='ebooks'?'View ebook':'Read it',row=el('div','row');row.style.marginTop='16px';
+  [[view,'↗'],['Download','↓']].forEach(([t,a])=>{
+    if(n.u){const l=el('a','btn fb'+(t==='Download'?' g':''),t+' '+a);l.href=n.u;l.target='_blank';l.rel='noopener';row.appendChild(l)}
+    else{const b=el('button','btn fb'+(t==='Download'?' g':''),t+' '+a);b.onclick=()=>toast('Sample file. The real file link goes here.');row.appendChild(b)}});
+  return row}
+function viewSample(v,n){
+  const f=N[n.parent],pad=el('div','pad');v.appendChild(pad);
+  if(n.it){const u=esc(n.it.url),yt=n.parent==='youtube',go=yt?'Watch on YouTube ↗':'Open ↗',link=`<a class="btn" href="${u}" target="_blank" rel="noopener">${go}</a>`;
+    pad.innerHTML=`<div class="ph"><button class="btn g" id="pb">← ${esc(f.name)}</button><h1>${esc(n.title)}</h1></div><div class="pj"><div class="stage"><div class="th2">${thumb(n)}</div></div><div class="info"><span class="lb" style="margin-top:0">About</span><p style="white-space:pre-line">${esc(n.it.description||'')}</p><span class="lb">Details</span><div class="kv"><span>folder</span><span>${esc(f.name)}</span></div>${isAudio(n.it.url)?`<audio controls src="${u}" style="width:100%;margin:10px 0"></audio>`:''}<p>${link}</p></div></div>`;
+    if(yt){const st=$('.stage',pad);st.style.position='relative';st.appendChild(playBtn(n))}$('#pb',pad).onclick=()=>nav(f.id);return}
+  pad.appendChild(el('div','ph',`<button class="btn g" id="pb">← ${esc(f.name)}</button><h1></h1><span class="tag" style="margin:0;background:#3a4558">sample</span>`));$('h1',pad).textContent=n.title;$('#pb',pad).onclick=()=>nav(f.id);
+  const doc=f.id==='ebooks';
+  const info=el('div','info',`<span class="lb" style="margin-top:0">About</span><p>${doc?'Sample '+(f.id==='ebooks'?'ebook':'article')+'. Visitors will be able to view it online or download it from here.':'This is a sample '+esc(f.name.toLowerCase())+' item.'}</p><span class="lb">Details</span><div class="kv"><span>file</span><span>${esc(n.name)}</span></div><div class="kv"><span>folder</span><span>${esc(f.name.toLowerCase())}/</span></div>`);
+  if(doc)info.appendChild(fileLinks(n,f));
+  const pj=el('div','pj',`<div class="stage"><div class="th2">${thumb(n)}</div></div>`);pj.appendChild(info);pad.appendChild(pj);
+}
+function viewPost(v,n){const p=n.post,pad=el('div','pad');v.appendChild(pad);
+  pad.appendChild(el('div','ph',`<button class="btn" id="pb">← Journal</button><span class="tag" style="margin:0;background:#3a4558">${p.sample?'sample':'post'}</span>`));$('#pb',pad).onclick=()=>nav('journal');
+  const r=el('div','rd');const d=el('small');d.textContent=p.date;d.style.cssText='font:12px var(--mono);color:var(--acc);letter-spacing:.08em;text-transform:uppercase';r.appendChild(d);
+  const h=el('h1');h.textContent=p.title;h.style.cssText='font:700 clamp(26px,3.4vw,40px)/1.15 var(--head);letter-spacing:-.02em;margin:8px 0 14px';r.appendChild(h);
+  if(p.custom){pad.appendChild(r);pad.appendChild(p.custom==='other'?otherBlock():p.custom==='tools'?toolsBlock():p.custom==='names'?namesBlock():p.custom==='exp'?expBlock():journeyBlock());return}
+  p.body.forEach(t=>{const q=el('p');q.textContent=t;r.appendChild(q)});pad.appendChild(r)}
+function viewEmpty(v){v.classList.add('emp');v.appendChild(el('div','wall','<i class="w1"></i><i class="w2"></i><i class="w3"></i><div class="wg"></div><div class="wc"><b id="wclk"></b><span id="wdate"></span><span class="wr">Hybrid Engineer</span></div>'));tickWall()}
+function tickWall(){const c=$('#wclk');if(!c)return;const d=new Date();c.textContent=d.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});$('#wdate').textContent=d.toLocaleDateString([],{weekday:'long',month:'long',day:'numeric'})}
+function journeyBlock(){
+  const t=el('div','jn',`<p class="jl">2022 – 2026 · The evolution into a Hybrid Engineer</p><div class="tl"></div>`);
+  JOURNEY.forEach(j=>{const d=el('div','',`<small></small><b></b>`);$('small',d).textContent=j[0];$('b',d).textContent=j[1];j[2].forEach(x=>{const p=el('p');p.textContent=x;d.appendChild(p)});if(j[3].length)d.insertAdjacentHTML('beforeend',chipsH(j[3]));$('.tl',t).appendChild(d)});
+  const df=el('div','jd',`<span class="lb" style="margin-top:6px">What makes me different</span>`);DIFF.forEach(x=>{const p=el('p');p.textContent=x;df.appendChild(p)});t.appendChild(df);
+  const hy=el('div','jd',`<span class="lb">2026 · The identity</span><h3 class="hy">Hybrid Engineer</h3><p class="hs">Creativity. Technology. Innovation.</p><p>An evolving combination of creative thinking, digital design, development, business knowledge, automation and AI. I identify with the term Hybrid Engineer because my journey has taken me across different but connected disciplines. I bring together:</p>${chipsH(HYBRID)}<p style="margin-top:14px">I am still learning, still improving and still discovering new possibilities. My goal has never been to know everything. My goal is to keep expanding what I can create.</p>`);t.appendChild(hy);
+  return t}
+function otherBlock(){
+  const t=el('div','jn');
+  t.appendChild(el('p','jl','The failures behind the progress · DJ Israel'));
+  const intro=el('div','jd');intro.style.marginTop='0';const ip=el('p');ip.textContent='Not every chapter was successful. Some taught me skills. Others taught me patience, caution, discipline and the importance of never giving up.';intro.appendChild(ip);t.appendChild(intro);
+  const tl=el('div','tl');t.appendChild(tl);
+  OTHER.forEach(c=>{const d=el('div','',`<small></small><b></b><em class="sb"></em>`);$('small',d).textContent=c[0];$('b',d).textContent=c[1];$('.sb',d).textContent=c[2];
+    c[3].forEach(x=>{const p=el('p');p.textContent=x;d.appendChild(p)});
+    d.appendChild(el('span','lb','What it taught me'));const ul=el('ul','ls');c[4].forEach(x=>{const li=el('li');li.textContent=x;ul.appendChild(li)});d.appendChild(ul);tl.appendChild(d)});
+  const blk=(label,arr,extra)=>{const d=el('div','jd',`<span class="lb" style="margin-top:6px"></span>`);$('.lb',d).textContent=label;arr.forEach(x=>{const p=el('p');p.textContent=x;d.appendChild(p)});if(extra)d.insertAdjacentHTML('beforeend',extra);t.appendChild(d)};
+  blk('What all my failures have in common',COMMON);
+  blk('My philosophy',PHIL,'<h3 class="hy" style="font-size:clamp(22px,3vw,34px)">I am not perfect. I am still becoming.</h3><p class="hs">Fear of God. Courage to create. Humility to learn.</p><p class="hs" style="margin-top:4px">DJ Israel · Hybrid Engineer</p>');
+  return t}
+function toolsBlock(){
+  const t=el('div','jn');t.appendChild(el('p','jl','Tools, technologies and working philosophy · 2022 – 2026'));
+  const tl=el('div','tl');t.appendChild(tl);
+  TOOLS.forEach(c=>{const d=el('div','',`${ilu(c[2])}<small></small><b></b>`);$('small',d).textContent=c[0];$('b',d).textContent=c[1];
+    c[3].forEach(x=>{const p=el('p');p.textContent=x;d.appendChild(p)});
+    if(c[4].length){const ul=el('ul','ls');c[4].forEach(x=>{const li=el('li');li.textContent=x;ul.appendChild(li)});d.appendChild(ul)}
+    d.appendChild(el('span','clr',''));tl.appendChild(d)});
+  const w=el('div','jd',`<span class="lb" style="margin-top:6px">Why I prefer visual development over traditional coding</span>`);WHYV.forEach(x=>{const p=el('p');p.textContent=x;w.appendChild(p)});
+  const tb=el('table','cmp');tb.innerHTML='<tr><th>Traditional coding</th><th>Visual development</th></tr>'+CMP.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('');w.appendChild(tb);
+  const q=el('p');q.style.marginTop='14px';q.textContent='There are situations where code gives more flexibility, control and customisation. There are also situations where visual tools make development faster and more accessible. I choose the approach that makes the most sense for the project.';w.appendChild(q);t.appendChild(w);
+  const n=el('div','jd',`${ilu('cloud')}<span class="lb" style="margin-top:6px">My next chapter: cloud engineering</span><p>My journey is still ongoing. After exploring creative production, design, frontend development, automation and backend systems, I am becoming increasingly interested in cloud engineering. I want to understand more about the infrastructure that makes modern applications accessible, reliable and scalable.</p><span class="lb">My next learning direction</span>`);
+  const ul=el('ul','ls');NEXT.forEach(x=>{const li=el('li');li.textContent=x;ul.appendChild(li)});n.appendChild(ul);
+  const np=el('p');np.style.marginTop='12px';np.textContent='Linux is particularly important because it gives me another way to understand and manage the systems behind applications. I am currently building towards this next chapter rather than claiming to be an established cloud engineer.';n.appendChild(np);n.appendChild(el('span','clr',''));t.appendChild(n);
+  const ph=el('div','jd',`<span class="lb" style="margin-top:6px">My working philosophy</span><h3 class="hy" style="font-size:clamp(22px,3vw,34px)">Visual thinking. Technical understanding. Creative execution.</h3><p>I do not want to be limited to one tool or one development method. I want to understand the available technologies, choose the right approach and build something useful. I may use a visual builder today, an automation platform tomorrow, and a terminal when a technical task requires it.</p><p>The tool is not my identity. What I can create with it is what matters.</p><p class="hs">DJ Israel · Hybrid Engineer · Always evolving</p><p class="hs" style="margin-top:4px">Fear of God. Courage to create. Humility to learn.</p>`);t.appendChild(ph);
+  return t}
+function namesBlock(){
+  const t=el('div','jn');t.appendChild(el('p','jl','Three names, three parts of my identity'));
+  const tl=el('div','tl');t.appendChild(tl);
+  NAMES.forEach(c=>{const d=el('div','',`${ilu(c[2])}<small></small><b></b>`);$('small',d).textContent=c[0];$('b',d).textContent=c[1];
+    c[3].forEach(x=>{const p=el('p');p.textContent=x;d.appendChild(p)});
+    if(c[4].length){const ul=el('ul','ls');c[4].forEach(x=>{const li=el('li');li.textContent=x;ul.appendChild(li)});d.appendChild(ul)}
+    d.appendChild(el('span','clr',''));tl.appendChild(d)});
+  const fh=el('div','jd',`<span class="lb" style="margin-top:6px">Why do some people call it Full Hybrid Engineer?</span>`);FULLH.forEach(x=>{const p=el('p');p.textContent=x;fh.appendChild(p)});t.appendChild(fh);
+  const th=el('div','jd',`<span class="lb" style="margin-top:6px">How the three identities connect</span><div class="three"></div>`);
+  THREE.forEach(x=>{const c=el('div','',`<b></b><em></em><small></small>`);$('b',c).textContent=x[0];$('em',c).textContent=x[1];$('small',c).textContent=x[2];$('.three',th).appendChild(c)});t.appendChild(th);
+  const w=el('div','jd',`<span class="lb" style="margin-top:6px">Why DJ Israel? Why ABM? Why Hybrid Engineer?</span>`);WHYN.forEach(x=>{const p=el('p');p.textContent=x;w.appendChild(p)});
+  w.insertAdjacentHTML('beforeend','<h3 class="hy" style="font-size:clamp(18px,2.4vw,26px);line-height:1.25">DJ Israel is my creative identity. ABM is my business identity. Hybrid Engineer is how I describe the way I build.</h3>');t.appendChild(w);
+  return t}
+function expBlock(){
+  const t=el('div','jn');t.appendChild(el('p','jl','Experience, expertise and working with me'));
+  const qa=(q,ps,ls)=>{const d=el('div','jd qa');d.style.marginTop='22px';const h=el('h3','qh');h.textContent=q;d.appendChild(h);ps.forEach(x=>{const p=el('p');p.textContent=x;d.appendChild(p)});
+    if(ls.length){d.appendChild(el('span','lb','My experience has also covered'));const ul=el('ul','ls');ls.forEach(x=>{const li=el('li');li.textContent=x;ul.appendChild(li)});d.appendChild(ul)}return d};
+  QA.slice(0,1).forEach(x=>t.appendChild(qa(...x)));
+  QA.slice(1).forEach(x=>t.appendChild(qa(...x)));
+  const sk=el('div','jd qa',`<h3 class="qh">What areas do you currently specialise in?</h3><p>My experience covers several creative and technical areas. This is my current self-assessment of my confidence and experience.</p><div class="bars"></div><p class="hs" style="margin-top:10px">Current skill confidence</p><p>These figures are my personal assessment, not professional certifications or a claim of perfection. I believe in being honest about what I can do, what I am improving and what requires further learning.</p>`);
+  SKILLS.forEach(([n,v])=>{const r=el('div','bar',`<div class="bt"><span></span><b>${v}%</b></div><div class="bk"><i style="width:${v}%"></i></div>`);$('span',r).textContent=n;$('.bars',sk).appendChild(r)});t.appendChild(sk);
+  const hw=el('div','jd qa',`<h3 class="qh">How can I work with you?</h3><p>You can reach out with your project idea, business requirements or the challenge you want to solve. We can discuss the requirements, understand the expected outcome and determine whether my skills and experience are suitable for the project.</p><div class="row" style="margin-top:14px"><button class="btn" id="xc">Contact me →</button><button class="btn" id="xw">See my websites →</button></div>`);
+  $('#xc',hw).onclick=()=>nav('contact');$('#xw',hw).onclick=()=>nav('websites');t.appendChild(hw);return t}
+function viewAbout(v){const p=el('div','pad',aboutBlock());v.appendChild(p);const b=el('div','row','<button class="btn" id="aj">Read my journey →</button><button class="btn" id="a1">See my websites →</button><button class="btn g" id="a2">Contact me</button><button type="button" id="a3" aria-label="Site owner area" style="background:none;border:0;color:inherit;opacity:.4;font:inherit;padding:4px 10px;cursor:default">..</button>');b.style.marginTop='16px';p.appendChild(b);$('#a3',p).onclick=()=>nav('only');$('#aj',p).onclick=()=>nav('journal/journey');$('#a1',p).onclick=()=>nav('websites');$('#a2',p).onclick=()=>nav('contact')}
+function viewContact(v){const p=el('div','pad',contactBlock());wireCopy(p);v.appendChild(p)}
+
+/* ================= owner page ================= */
+let token='',before=[];
+/* Leaving the owner page ends the session: the password is needed again. */
+function endSession(){if(token&&token!=='demo')sb('/auth/v1/logout',{method:'POST'}).catch(()=>{});token=''}
+/* Demo password: works only while Supabase is NOT connected. Nothing it changes is saved. */
+const DEMO_PW='demo1234';
+const asRows=()=>PROJ.map(p=>({id:p.id,name:p.name,tag:p.tag,description:p.d,stack:p.s.join(', '),url:p.u,hue:p.h,image:p.img||''}));
+let ITEMS=[],folder='websites';
+const IMG=u=>`<span class="shot"><img class="bk" src="${esc(u)}" alt="" aria-hidden="true"><img class="fg" src="${esc(u)}" alt=""></span>`;
+const isImg=u=>/^blob:.*#img$|\.(png|jpe?g|gif|webp|svg)$/i.test(u),isAudio=u=>/^blob:.*#aud$|\.(mp3|wav|m4a|ogg)$/i.test(u);
+function setItems(rows){ITEMS=rows||[];Object.keys(SAMP).forEach(f=>{N[f].kids.forEach(k=>delete N[k]);const mine=sortBy(ITEMS.filter(r=>r.folder===f),f),k=FOLD.find(x=>x.id===f).k;
+  N[f].kids=(mine.length?mine.map(r=>mk({id:f+'/'+r.id,name:r.title,title:r.title,type:'file',kind:'sample',parent:f,k,it:r})):SAMP[f].map(([file,title])=>mk({id:f+'/'+file,name:file,title,type:'file',kind:'sample',parent:f,k}))).map(n=>n.id)});
+  hist=hist.filter(i=>N[i]);if(!N[cur])cur='home';render()}
+const loadItems=()=>sb('/rest/v1/items?select=*&order=created_at').then(r=>{keep('items',r);setItems(r)});
+function demo(path,opt){const isItem=path.includes('/items');let rows=isItem?ITEMS.slice():asRows();if(!opt.method)return rows;const id=decodeURIComponent(path.split('id=eq.')[1]||''),b=opt.body&&JSON.parse(opt.body);let out;
+  if(opt.method==='POST'){rows.push(b);out=[b]}else{out=rows.filter(r=>r.id===id);if(opt.method==='PATCH')out.forEach(r=>Object.assign(r,b));else rows=rows.filter(r=>r.id!==id)}
+  (isItem?setItems:setProj)(rows);return out}
+const FIELD='width:100%;margin:0 0 10px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(7,10,15,.72);color:#fff;font:inherit';
+async function sb(path,opt={}){if(token==='demo')return demo(path,opt);const r=await fetch(SB_URL+path,{...opt,headers:{apikey:SB_KEY,'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{}),...opt.headers}});
+  if(r.status===401)token='';if(!r.ok)throw new Error(r.status);const t=await r.text();return t?JSON.parse(t):null}
+/* card order chosen on the owner page, kept in settings (key: card_order) */
+let ORDER={};
+function sortBy(rows,f){const o=ORDER[f]||[],at=r=>{const i=o.indexOf(String(r.id));return i<0?1e9:i};return [...rows].sort((a,b)=>at(a)-at(b))}
+function posSelect(list,i){const q=el('select','',list.map((_,n)=>`<option value="${n}" ${n===i?'selected':''}>${n+1}</option>`).join(''));q.setAttribute('aria-label','Position of '+(list[i].name||list[i].title));q.style.cssText=FIELD+';width:72px;margin:0';
+  q.onchange=()=>moveCard(list,i,+q.value);return q}
+async function moveCard(list,i,to){if(i===to)return;const old=ORDER[folder],ids=list.map(x=>String(x.id));ids.splice(to,0,ids.splice(i,1)[0]);ORDER={...ORDER,[folder]:ids};
+  try{if(token!=='demo'){const d=await sb('/rest/v1/settings?on_conflict=key',{method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=representation'},body:JSON.stringify({key:'card_order',value:JSON.stringify(ORDER)})});if(!d.length)throw 0}applyOrder();toast('Order saved')}
+  catch(e){ORDER={...ORDER,[folder]:old};render();toast('Order not saved. Log in again and retry.')}}
+/* drag handle: carry a card up or down (mouse or finger) */
+function dragHandle(row,list,i){const h=el('button','btn','⠿');h.type='button';h.setAttribute('aria-label','Drag to move '+(list[i].name||list[i].title));h.style.cssText='cursor:grab;touch-action:none;padding:8px 12px';row.dataset.sort='1';row.style.flexWrap='wrap';
+  const pic=list[i].img||list[i].image;const t=el('span','',pic?IMG(pic):'');t.style.cssText='flex:none;width:64px;height:40px;border-radius:8px;overflow:hidden;background:rgba(148,163,184,.15)';row.prepend(h,t);
+  h.onpointerdown=e=>{e.preventDefault();row.style.outline='2px solid var(--acc)';
+    const move=ev=>{const box=$('#view').getBoundingClientRect();if(ev.clientY<box.top+50)$('#view').scrollTop-=14;if(ev.clientY>box.bottom-50)$('#view').scrollTop+=14;
+      const over=$$('[data-sort]',row.parentNode).find(o=>{const r=o.getBoundingClientRect();return o!==row&&ev.clientY>r.top&&ev.clientY<r.bottom});
+      if(over){const down=row.compareDocumentPosition(over)&Node.DOCUMENT_POSITION_FOLLOWING;over.parentNode.insertBefore(row,down?over.nextSibling:over)}};
+    const end=()=>{removeEventListener('pointermove',move);removeEventListener('pointerup',end);removeEventListener('pointercancel',end);row.style.outline='';moveCard(list,i,$$('[data-sort]',row.parentNode).indexOf(row))};
+    addEventListener('pointermove',move);addEventListener('pointerup',end);addEventListener('pointercancel',end)}}
+function applyOrder(){setProj(asRows());setItems(ITEMS)}
+function setProj(rows){if(!rows||!rows.length)return;rows=sortBy(rows,'websites');
+  PROJ.forEach(p=>delete N[p.id]);
+  PROJ.splice(0,PROJ.length,...rows.map(r=>({id:r.id,file:r.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.html',h:r.hue,name:r.name,tag:r.tag,i:r.name.split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase(),d:r.description,s:r.stack.split(',').map(x=>x.trim()).filter(Boolean),u:r.url,img:r.image||''})));
+  N.websites.kids=PROJ.map(p=>mk({id:p.id,name:p.file,title:p.name,type:'file',kind:'project',p,parent:'websites',k:'site'}).id);
+  hist=hist.filter(i=>N[i]);if(!N[cur])cur='home';render()}
+/* last loaded data, so returning visitors see the real cards at once */
+let CACHE={};try{CACHE=JSON.parse(localStorage.getItem('dj-cache'))||{}}catch(e){}
+function keep(k,v){CACHE[k]=v;try{localStorage.setItem('dj-cache',JSON.stringify(CACHE))}catch(e){}}
+const loadProj=()=>sb('/rest/v1/projects?select=*&order=created_at').then(r=>{keep('projects',r);setProj(r)});
+function busy(b,text){const old=b.textContent;b.disabled=true;b.textContent=text;return()=>{b.disabled=false;b.textContent=old}}
+function viewOnly(v){const p=el('div','pad');v.appendChild(p);token?editor(p):login(p)}
+function login(p){const on=SB_URL&&SB_KEY,f=el('form','qa',`<h3 class="qh">This area is for the site owner only</h3><p>Visitors don’t need it. Use the back arrow to keep browsing.</p><input type="password" name="pw" aria-label="Password" autocomplete="new-password" required style="${FIELD}"><button class="btn">Open</button>${on?'':'<p>Demo mode: the database is not connected yet, so nothing is saved.</p>'}`);p.appendChild(f);
+  f.onsubmit=async e=>{e.preventDefault();if(!on){if(f.pw.value!==DEMO_PW)return toast('Wrong password');before=asRows();token='demo';return render(true)}
+    const done=busy($('button',f),'Logging in…');
+    try{token=(await sb('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email:SB_OWNER,password:f.pw.value})})).access_token;render(true)}
+    catch(x){done();toast('Could not sign in. Check your password and connection.')}}}
+async function upload(file){const tail=file.type.startsWith('image/')?'#img':file.type.startsWith('audio/')?'#aud':'';if(token==='demo')return URL.createObjectURL(file)+tail;
+  const name=Date.now()+'-'+file.name.replace(/[^\w.-]+/g,'-');await sb('/storage/v1/object/files/'+name,{method:'POST',headers:{'Content-Type':file.type||'application/octet-stream'},body:file});return SB_URL+'/storage/v1/object/public/files/'+name}
+function itemEditor(p){let editing=null;
+  const f=el('form','qa',`<h3 class="qh">Add to ${esc(N[folder].name)}</h3><input name="title" placeholder="Title" aria-label="Title" required style="${FIELD}"><input name="description" placeholder="Short description" aria-label="Short description" style="${FIELD}"><input name="url" type="url" pattern="https://.*" placeholder="Link (https://…), or choose a file below" aria-label="Link" style="${FIELD}"><label style="display:block;margin:0 0 4px">File (the ebook, song, photo or document)</label><input name="file" type="file" aria-label="File" style="${FIELD}"><label style="display:block;margin:0 0 4px">Picture (optional)</label><input name="pic" type="file" accept="image/*" aria-label="Picture" style="${FIELD}"><button class="btn">Save</button>`);p.appendChild(f);
+  sortBy(ITEMS.filter(r=>r.folder===folder),folder).forEach((x,i,list)=>{const r=el('div','row',`<b style="flex:1">${esc(x.title)}</b><button class="btn">Edit</button><button class="btn">Delete</button>`);r.style.cssText='display:flex;gap:8px;align-items:center;margin-top:10px;max-width:760px';p.appendChild(r);
+    const[ed,del]=$$('button',r);r.insertBefore(posSelect(list,i),ed);dragHandle(r,list,i);
+    ed.onclick=()=>{editing=x;f.title.value=x.title;f.description.value=x.description||'';f.url.value=x.url.startsWith('https://')?x.url:'';$('h3',f).textContent='Edit '+x.title;f.scrollIntoView()};
+    del.onclick=async()=>{if(del.textContent==='Delete'){del.textContent='Tap again to delete';return}
+      try{const d=await sb('/rest/v1/items?id=eq.'+x.id,{method:'DELETE',headers:{Prefer:'return=representation'}});if(!d.length)throw 0;await loadItems();toast('Deleted')}catch(e){toast('Not deleted. Log in again and retry.')}}});
+  f.onsubmit=async e=>{e.preventDefault();const file=f.file.files[0],btn=$('button',f);if(!file&&!f.url.value&&!editing)return toast('Add a link or choose a file');const done=busy(btn,'Saving…');
+    try{const b={folder,title:f.title.value,description:f.description.value,url:file?await upload(file):f.url.value||editing.url};if(f.pic.files[0])b.image=await upload(f.pic.files[0]);if(!editing&&token==='demo')b.id=Date.now();
+      const d=await sb('/rest/v1/items'+(editing?'?id=eq.'+editing.id:''),{method:editing?'PATCH':'POST',headers:{Prefer:'return=representation'},body:JSON.stringify(b)});if(!d.length)throw 0;await loadItems();toast('Saved')}
+    catch(x){done();toast('Not saved. Check the file size, or log in again.')}}}
+function editor(p){let editing='';
+  const f=el('form','qa',`<h3 class="qh">Add a project</h3>${[['name','Project name'],['url','Link (https://…)'],['description','Short description'],['stack','Built with (comma separated)'],['tag','Label, e.g. Live or New']].map(([n,l])=>`<input name="${n}" placeholder="${l}" aria-label="${l}" ${n==='url'?'type="url" pattern="https://.*"':''} required style="${FIELD}">`).join('')}<label style="display:block;margin:0 0 4px">Picture (optional)</label><input name="pic" type="file" accept="image/*" aria-label="Picture" style="${FIELD}"><button class="btn">Save project</button>`);
+  const top=el('div','row',`<b style="flex:1">${token==='demo'?'Demo mode: nothing is saved':'Signed in as owner'}</b><button class="btn" id="out">Log out</button>`);top.style.cssText='display:flex;gap:8px;align-items:center;margin-bottom:12px;max-width:760px';const pick=el('select','',['websites',...Object.keys(SAMP)].map(id=>`<option value="${id}" ${id===folder?'selected':''}>${esc(N[id].name)}</option>`).join(''));pick.style.cssText=FIELD+';max-width:760px;display:block';pick.setAttribute('aria-label','Folder');pick.onchange=()=>{folder=pick.value;render()};const ph=el('form','qa',`<h3 class="qh">Profile picture</h3><img src="${esc(PHOTO||'')}" alt="Current profile picture" style="width:96px;height:96px;border-radius:50%;object-fit:cover;display:block;margin-bottom:10px"><input name="photo" type="file" accept="image/*" aria-label="New profile picture" required style="${FIELD}"><button class="btn">Change picture</button>`);ph.style.marginBottom='12px';
+  ph.onsubmit=async e=>{e.preventDefault();const done=busy($('button',ph),'Uploading…');
+    try{const u=await upload(ph.photo.files[0]);if(token!=='demo'){const d=await sb('/rest/v1/settings?on_conflict=key',{method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=representation'},body:JSON.stringify({key:'about_photo',value:u})});if(!d.length)throw 0}PHOTO=u;avatar();render();toast('Profile picture changed')}
+    catch(x){done();toast('Picture not changed. Log in again and retry.')}};
+  p.append(top,ph,pick);
+  $('#out',top).onclick=()=>{nav('about')};
+  if(folder!=='websites')return itemEditor(p);p.appendChild(f);
+  PROJ.forEach((x,i)=>{const r=el('div','row',`<b style="flex:1">${esc(x.name)}</b><button class="btn">Edit</button><button class="btn">Delete</button>`);r.style.cssText='display:flex;gap:8px;align-items:center;margin-top:10px;max-width:760px';p.appendChild(r);
+    const[ed,del]=$$('button',r);r.insertBefore(posSelect(PROJ.slice(),i),ed);dragHandle(r,PROJ.slice(),i);
+    ed.onclick=()=>{editing=x.id;f.name.value=x.name;f.url.value=x.u;f.description.value=x.d;f.stack.value=x.s.join(', ');f.tag.value=x.tag;$('h3',f).textContent='Edit '+x.name;f.scrollIntoView()};
+    del.onclick=async()=>{if(PROJ.length<2)return toast('Keep at least one project');if(del.textContent==='Delete'){del.textContent='Tap again to delete';return}
+      try{const d=await sb('/rest/v1/projects?id=eq.'+encodeURIComponent(x.id),{method:'DELETE',headers:{Prefer:'return=representation'}});if(!d.length)throw 0;await loadProj();toast('Deleted')}catch(e){toast('Not deleted. Log in again and retry.')}}});
+  f.onsubmit=async e=>{e.preventDefault();const b=Object.fromEntries(new FormData(f)),pic=f.pic.files[0];delete b.pic;if(!editing){b.id='p-'+Date.now();b.hue=Math.floor(Math.random()*360)}
+    const done=busy($('button',f),'Saving…');
+    try{if(pic)b.image=await upload(pic);const d=await sb('/rest/v1/projects'+(editing?'?id=eq.'+encodeURIComponent(editing):''),{method:editing?'PATCH':'POST',headers:{Prefer:'return=representation'},body:JSON.stringify(b)});if(!d.length)throw 0;await loadProj();toast('Saved')}
+    catch(x){done();toast('Not saved. Log in again and retry.')}}}
+
+/* ================= terminal ================= */
+let termCwd='~',termInit=false;
+function viewTerm(v){
+  const pad=el('div','pad');pad.style.cssText='height:100%;display:flex';const t=el('div','term');t.style.flex='1';pad.appendChild(t);v.appendChild(pad);
+  const out=(s,k='o')=>{const d=el('div',k);d.textContent=s;t.insertBefore(d,t.lastElementChild)};
+  const pr=()=>`israel@portfolio:${termCwd}$`;
+  function prompt(){const r=el('div','in',`<span class="p">${esc(pr())}</span><input spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Terminal input">`);t.appendChild(r);const i=$('input',r);i.focus({preventScroll:true});
+    i.onkeydown=e=>{if(e.key!=='Enter')return;const val=i.value.trim();r.innerHTML=`<span class="p">${esc(pr())}</span> <span class="h"></span>`;$('.h',r).textContent=val;run(val);prompt();t.scrollTop=1e9}}
+  const dirNode=()=>termCwd==='~'?null:N[termCwd.replace('~/','')];
+  const find=a=>{a=(a||'').replace(/\/$/,'').toLowerCase();if(!a)return null;if(N[a])return N[a];const d=dirNode(),all=Object.values(N);return all.find(n=>n.name.toLowerCase()===a&&(!d||n.parent===d.id))||all.find(n=>n.name.toLowerCase()===a)};
+  function run(val){
+    if(!val)return;const [cmd,...rest]=val.split(/\s+/),arg=rest.join(' ');
+    const C={
+     help:()=>out('help  ls  cd <dir>  cat <file>  open <name>  tree  whoami  neofetch  projects  contact  theme <blue|cyan|violet|rose>  date  clear'),
+     ls:()=>{const n=arg?find(arg):dirNode();if(arg&&!n)return out('ls: no such file or directory: '+arg,'e');if(n&&n.type==='dir')out(n.kids.map(k=>N[k].name).join('  '));else if(!n)out(FOLD.map(f=>f.id+'/').join('  ')+'  about  contact  terminal');else out(n.name)},
+     cd:()=>{if(!arg||arg==='~'||arg==='..'){termCwd='~';return}const n=find(arg);if(!n||n.type!=='dir')return out('cd: not a directory: '+arg,'e');termCwd='~/'+n.id},
+     cat:()=>{const n=find(arg);if(!n||n.type==='dir')return out('cat: no such file: '+arg,'e');
+       if(n.id==='about')out('Akinpelu Israel — Hybrid Engineer.\nUI/UX designer & front-end developer building fast, scalable, visually engaging web experiences.');
+       else if(n.id==='contact')out('work:     uxulisrael@gmail.com\nemail:    akinpeluisrael123@gmail.com\nwhatsapp: 08135457403\nlocation: Nigeria · remote');
+       else if(n.kind==='project')out(n.p.name+' ['+n.p.tag+']\n'+n.p.d+'\nstack: '+n.p.s.join(', ')+'\nurl:   '+n.p.u);
+       else if(n.kind==='post')out(n.post.title+'\n'+n.post.body.join('\n'));else out('(sample file)')},
+     open:()=>{const n=find(arg);if(!n)return out('open: not found: '+arg,'e');nav(n.id);},
+     tree:()=>out('portfolio/\n'+FOLD.map(f=>'├── '+f.id+'/\n'+N[f.id].kids.map(k=>'│   ├── '+N[k].name).join('\n')).join('\n')),
+     whoami:()=>out('Akinpelu Israel — Hybrid Engineer · Nigeria'),
+     neofetch:()=>out('israel@portfolio\n──────────────────\nrole     Hybrid Engineer\nfocus    UI/UX · Frontend · Automation\nstack    Figma · Framer · Silex · n8n\nbackend  Supabase\nstatus   available for select projects'),
+     projects:()=>nav('websites'),contact:()=>nav('contact'),
+     theme:()=>{if(THEMES[arg]){setTheme(arg);out('theme: '+arg)}else out('usage: theme blue|cyan|violet|rose','e')},
+     date:()=>out(new Date().toString()),
+     clear:()=>{$$('.o,.h,.e',t).forEach(n=>n.remove());$$('.in',t).forEach((n,i,a)=>{if(i<a.length-1)n.remove()})},
+     sudo:()=>out('nice try.')};
+    (C[cmd]||(()=>out(cmd+': command not found. type "help"','e')))();
+  }
+  out('Welcome to israel@portfolio. Type "help" to see commands.');prompt();t.onclick=()=>{const i=$('input',t);i&&i.focus()};
+}
+
+/* ================= theme ================= */
+const THEMES={blue:['#4f8cff','79,140,255'],cyan:['#22d3ee','34,211,238'],violet:['#a78bfa','167,139,250'],rose:['#fb7185','251,113,133']};
+function setTheme(t){document.documentElement.dataset.theme=t;window.bgColor(THEMES[t][1]);$$('.tdots button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));try{localStorage.setItem('dj4-theme',t)}catch(e){}}
+['#tdots','#mdots'].forEach(s=>Object.keys(THEMES).forEach(t=>{const b=el('button');b.dataset.t=t;b.style.background=THEMES[t][0];b.title=t;b.setAttribute('aria-label','Theme '+t);b.onclick=()=>setTheme(t);$(s).appendChild(b)}));
+
+/* ================= palette ================= */
+let pItems=[],pSel=0;
+function paletteItems(q){
+  q=q.toLowerCase().trim();
+  const all=[...Object.values(N).filter(n=>n.type!=='page').map(n=>({t:n.type==='dir'?n.name+'/':(n.title||n.name),sub:n.type==='dir'?'folder':n.parent,run:()=>nav(n.id)})),
+    {t:'Home',sub:'page',run:()=>nav('home')},{t:'About me',sub:'page',run:()=>nav('about')},{t:'Contact',sub:'page',run:()=>nav('contact')},{t:'Open terminal',sub:'command',run:()=>nav('terminal')},
+    ...Object.keys(THEMES).map(t=>({t:'Theme: '+t,sub:'command',run:()=>setTheme(t)})),
+    {t:'View: grid',sub:'command',run:()=>{vm='grid';render()}},{t:'View: list',sub:'command',run:()=>{vm='list';render()}}];
+  return q?all.filter(a=>(a.t+' '+a.sub).toLowerCase().includes(q)):all.slice(0,14);
+}
+function drawPal(){const l=$('#pl');l.innerHTML='';pItems=paletteItems($('#pi').value);pSel=Math.min(pSel,Math.max(0,pItems.length-1));
+  pItems.forEach((a,i)=>{const b=el('button',i===pSel?'on':'','<span></span><small></small>');$('span',b).textContent=a.t;$('small',b).textContent=a.sub;b.onclick=()=>pick(i);b.onmouseenter=()=>{pSel=i;$$('#pl button').forEach((x,j)=>x.classList.toggle('on',j===i))};l.appendChild(b)});
+  if(!pItems.length)l.innerHTML='<div style="padding:16px;color:var(--mute);font:13px var(--mono)">No results</div>'}
+function pick(i){const a=pItems[i];if(!a)return;closePal();a.run()}
+function openPal(){$('#pal').classList.add('on');$('#pi').value='';pSel=0;drawPal();setTimeout(()=>$('#pi').focus(),20)}
+function closePal(){$('#pal').classList.remove('on')}
+$('#pi').oninput=()=>{pSel=0;drawPal()};
+$('#pi').onkeydown=e=>{if(e.key==='ArrowDown'){e.preventDefault();pSel=Math.min(pItems.length-1,pSel+1);drawPal();$('#pl .on')?.scrollIntoView({block:'nearest'})}else if(e.key==='ArrowUp'){e.preventDefault();pSel=Math.max(0,pSel-1);drawPal();$('#pl .on')?.scrollIntoView({block:'nearest'})}else if(e.key==='Enter')pick(pSel)};
+$('#pal').onclick=e=>{if(e.target.id==='pal')closePal()};
+
+/* ================= menu + keys ================= */
+function renderMenu(){const l=$('#ml');l.innerHTML='';
+  const add=(ic,t,fn,k)=>{const b=el('button','mi',`${ic}<span></span>${k?`<kbd>${k}</kbd>`:''}`);$('span',b).textContent=t;b.onclick=()=>{$('#menu').classList.remove('on');fn()};l.appendChild(b)};
+  add(G.search,'Search…',openPal,'Ctrl K');add(G.home,'Home',()=>nav('home'));add(G.user,'About me',()=>nav('about'));add(G.mail,'Contact',()=>nav('contact'));add(G.term,'Terminal',()=>nav('terminal'));
+  l.appendChild(el('h6','','Folders'));FOLD.forEach(f=>add(G[f.k],f.name,()=>nav(f.id)));
+  l.appendChild(el('h6','','Customize'));add(G.photo,'Change background image…',()=>$('#bgf').click());if(BGIMG)add(G.photo,'Remove background image',()=>{BGIMG=null;save('dj4-bg',null);applyBg();toast('Background removed')});
+  add(G.term,'Lite mode: '+(LITE?'on (tap to turn off)':'off (tap to turn on)'),()=>setLite(!LITE))}
+$('#start').onclick=e=>{e.stopPropagation();const m=$('#menu');if(!m.classList.contains('on'))renderMenu();m.classList.toggle('on')};
+document.addEventListener('click',e=>{if(!e.target.closest('#menu,#start'))$('#menu').classList.remove('on')});
+$('#bb').onclick=back;$('#ct').onclick=()=>nav('contact');$('#termb').onclick=()=>nav('terminal');
+$('#flt').oninput=e=>{flt=e.target.value.toLowerCase();render()};
+$$('#vt button').forEach(b=>b.onclick=()=>{vm=b.dataset.v;try{localStorage.setItem('dj4-vm',vm)}catch(e){}render()});
+document.addEventListener('keydown',e=>{
+  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();$('#pal').classList.contains('on')?closePal():openPal();return}
+  if(e.key==='Escape'){closePal();$('#menu').classList.remove('on');return}
+  if(e.altKey&&e.key==='ArrowLeft'){e.preventDefault();back()}
+  if(e.key==='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();openPal()}
+});
+
+/* ================= boot ================= */
+/* ================= customize: photo, background, clear page ================= */
+const PROFILE='me.jpg';/* fixed profile photo: set by the site owner in the code, visitors cannot change it */
+let PHOTO=PROFILE||null,BGIMG=null;
+try{localStorage.removeItem('dj4-photo');BGIMG=localStorage.getItem('dj4-bg')}catch(e){}
+const save=(k,v)=>{try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,v);return true}catch(e){return false}};
+function readImg(file,max,cb){if(!file)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=Math.round(im.width*k);cv.height=Math.round(im.height*k);cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);cb(cv.toDataURL('image/jpeg',.82))};im.onerror=()=>toast('Could not read that image');im.src=r.result};r.readAsDataURL(file)}
+function applyBg(){$('#bgimg').style.backgroundImage=BGIMG?`url("${BGIMG}")`:'';document.documentElement.classList.toggle('hasbg',!!BGIMG)}
+$('#bgf').onchange=e=>{readImg(e.target.files[0],1600,d=>{BGIMG=d;if(!save('dj4-bg',d))toast('Background set, but too big to remember after you close the page');else toast('Background changed');applyBg()});e.target.value=''};
+function avatar(){[['#bav','AI'],['#start','DJ']].forEach(([id,t])=>{const a=$(id);if(!a)return;if(PHOTO&&id==='#start'){a.style.backgroundImage=`url("${PHOTO}")`;a.style.backgroundSize='cover';a.style.backgroundPosition='center 40%';a.textContent=''}else{a.style.backgroundImage='';a.textContent=t}})}
+function wirePhoto(root){$$('[data-ph]',root).forEach(i=>i.onchange=()=>readImg(i.files[0],900,d=>{PHOTO=d;if(!save('dj4-photo',d))toast('Photo set, but too big to remember after you close the page');render()}))}
+applyBg();avatar();
+const t0=Date.now(),pad2=n=>String(n).padStart(2,'0');
+function lagos(){const d=new Date(),z={timeZone:'Africa/Lagos'};$('#wt').textContent=d.toLocaleTimeString('en-US',{...z,hour:'numeric',minute:'2-digit'});$('#wd').textContent=d.toLocaleDateString('en-GB',{...z,weekday:'short',day:'numeric',month:'short'})+' · WAT';$('#dial').style.setProperty('--p',d.getSeconds()/60*360+'deg')}
+lagos();
+setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('#wu').textContent=pad2(Math.floor(s/3600))+':'+pad2(Math.floor(s/60)%60)+':'+pad2(s%60);tickWall();lagos()},1000);
+let th='blue';try{const s=localStorage.getItem('dj4-theme');if(THEMES[s])th=s}catch(e){}
+setTheme(th);
+const h0=location.hash.slice(1);if(h0&&N[h0]&&N[h0].type!=='page'||['about','contact','terminal'].includes(h0)){cur=h0;hist=[h0]}
+/* live site: never draw demo cards first */
+let builtIn=[];
+if(SB_URL&&SB_KEY){builtIn=asRows();Object.keys(SAMP).forEach(f=>SAMP[f]=[]);ORDER=CACHE.order||{};
+  PROJ.forEach(p=>delete N[p.id]);PROJ.splice(0);N.websites.kids=[];
+  setItems(CACHE.items||[]);setProj(CACHE.projects);if(CACHE.photo)PHOTO=CACHE.photo}
+render(true);
+if(SB_URL&&SB_KEY){avatar();loadProj().catch(()=>{if(!PROJ.length)setProj(builtIn)});loadItems().catch(()=>{})}
+if(SB_URL&&SB_KEY)fetch(SB_URL+'/rest/v1/settings?select=key,value',{headers:{apikey:SB_KEY}}).then(r=>r.ok?r.json():[]).then(rows=>{rows.forEach(({key,value})=>{const v=(value||'').trim();if(key==='card_order'){try{ORDER=JSON.parse(v)||{};keep('order',ORDER);applyOrder()}catch(e){}}else if(key==='about_photo'&&v.startsWith('https://')&&(keep('photo',v),true)){if(v.startsWith('https://'))PHOTO=v}else if(key in LINKS){if(key.endsWith('email')||!v||v.startsWith('https://'))LINKS[key]=v}});YT_URL=LINKS.youtube;avatar();render()}).catch(()=>{});
+</script>
+</body>
+</html>

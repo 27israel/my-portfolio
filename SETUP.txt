@@ -1,0 +1,22 @@
+DJ ISRAEL PORTFOLIO: SUPABASE SETUP GUIDE
+
+1. Go to supabase.com and create a new project.
+2. Open SQL Editor, paste ALL of supabase.sql and press Run.
+3. Authentication > Users > Add user: uxulisrael@gmail.com, a strong password, and confirm the user automatically.
+4. In the Authentication sign-in settings, turn OFF "Allow new users to sign up".
+5. Copy the Project URL (Connect button) and the Publishable key (Settings > API Keys).
+   Never use the secret or service_role key in the website.
+6. In index.html, find:   const SB_URL='',SB_KEY=''
+   and put your URL and Publishable key between the quotes.
+7. Upload all the website files to your host.
+8. TEST: About me > ..  > password. Add one project with a picture, refresh, and check it is still there.
+   Change your profile picture. 
+
+WHAT IS STORED
+projects  = website projects
+items     = YouTube, graphics, automation, ebooks, leads, work, music, photos, clients
+settings  = profile picture (key: about_photo)
+files     = Storage bucket for uploaded pictures and files (public to view)
+
+NOT IN SUPABASE
+Journal posts are written inside index.html.
