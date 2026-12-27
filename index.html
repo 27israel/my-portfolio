@@ -561,7 +561,7 @@ function viewPost(v,n){const p=n.post,pad=el('div','pad');v.appendChild(pad);
   if(p.custom){pad.appendChild(r);pad.appendChild(p.custom==='other'?otherBlock():p.custom==='tools'?toolsBlock():p.custom==='names'?namesBlock():p.custom==='exp'?expBlock():journeyBlock());return}
   p.body.forEach(t=>{const q=el('p');q.textContent=t;r.appendChild(q)});pad.appendChild(r)}
 function viewEmpty(v){v.classList.add('emp');v.appendChild(el('div','wall','<i class="w1"></i><i class="w2"></i><i class="w3"></i><div class="wg"></div><div class="wc"><b id="wclk"></b><span id="wdate"></span><span class="wr">Hybrid Engineer</span></div>'));tickWall()}
-function tickWall(){const c=$('#wclk');if(!c)return;const d=new Date();c.textContent=d.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});$('#wdate').textContent=d.toLocaleDateString([],{weekday:'long',month:'long',day:'numeric'})}
+function tickWall(){const c=$('#wclk');if(!c)return;const d=new Date(),z={timeZone:'Africa/Lagos'};c.textContent=d.toLocaleTimeString('en-NG',{...z,hour:'2-digit',minute:'2-digit',hour12:true});$('#wdate').textContent=d.toLocaleDateString('en-NG',{...z,weekday:'long',month:'long',day:'numeric'})}
 function journeyBlock(){
   const t=el('div','jn',`<p class="jl">2022 – 2026 · The evolution into a Hybrid Engineer</p><div class="tl"></div>`);
   JOURNEY.forEach(j=>{const d=el('div','',`<small></small><b></b>`);$('small',d).textContent=j[0];$('b',d).textContent=j[1];j[2].forEach(x=>{const p=el('p');p.textContent=x;d.appendChild(p)});if(j[3].length)d.insertAdjacentHTML('beforeend',chipsH(j[3]));$('.tl',t).appendChild(d)});
