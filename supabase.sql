@@ -20,6 +20,7 @@ create table if not exists public.items (
 create table if not exists public.settings (key text primary key, value text);
 alter table public.projects add column if not exists image text;
 alter table public.items add column if not exists image text;
+alter table public.items add column if not exists testimonial text;
 
 alter table public.messages enable row level security;
 alter table public.projects enable row level security;
